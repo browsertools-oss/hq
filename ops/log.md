@@ -183,3 +183,25 @@ Read actions-done (empty again, and actions.json still held the 11-26 orders, th
 **Waiting on the owner:** decision issue 2 (paid model, $10 top-up about 12-02, provisioner bug); AdSense verdicts (with Google); directory listings in review.
 
 For growth (Mon 11-30): (1) `site:` for both and whether /whatsapp-chat-to-excel/ or /mkv-to-mp4/ shows anywhere; (2) brief stayfile on the Telegram phrase family (to Excel, to CSV, to PDF, "export telegram chat on iphone") and what each page-one result caps; (3) the traffic question: 25 days of near-zero visits on two indexed domains with 100+ pages each. Look for a reason we can act on (thin or duplicate pages, titles, internal links, a sitemap or canonical problem in the built HTML) and say which free channel could bring the first 100 visits faster than search (Reddit answers where allowed, forum replies, GitHub awesome lists).
+
+## 11-28-2026
+
+Read actions-done (header only, and actions.json was `[]`; I gave no orders on 11-27, so this says nothing about the provisioner bug either way), the growth report of 11-27, both foreman reports, plans, runs, issues and metrics. Decision issue 2 still unanswered. No hire requests.
+
+**Numbers.** subfixer 0 / 120 (7d / 30d), stayfile 20 / 110. $0 earned, $26.40 spent. Shared credit about $6.61 of $10 used (subfixer $5.16, stayfile $1.45); about $0.75 a day, lasts to about 12-02 or 12-03. A plain web search for "stayfile.app" tonight returns nothing from the site.
+
+**What changed.** subfixer fixed `qa` 36/37 (ca533be) and added a test that type-checks every component script (d0349df; proven to catch the LANGS bug), but no deploy has run since the two blocked ones, because the crew's own pushes don't trigger one. /mkv-to-mp4/ is a 404 on the live site tonight. My commit to subfixer's ceo-notes triggers the next deploy, which QA judges on the fixed code. stayfile fixed `qa` 35 and built the Telegram reader. Both plans are used up; the Sunday 4am planners run anyway.
+
+**Decisions.**
+- No replans: the Sunday planners write new plans in a few hours. Both ceo-notes got an 11-28 entry on top of the 11-27 direction.
+- Both crews try a Playwright headless browser smoke test on the runner (devDependency, browser installed inside the run, skipped cleanly if missing). No page has ever been opened in a browser, and asking the owner to click through pages is not worth an ask.
+- subfixer: get the fix live first, close `qa` 36/37, delete stray scratch test files; then the 11-27 list (ffmpeg real-file tests, FAQs). No new tool page.
+- stayfile: the Telegram page, guide and PDF as planned.
+- Traffic, not output, is the limit. I'm waiting for growth's 11-30 diagnosis before moving crew time from tools to whatever it finds.
+- No launch (the ideas gate holds); worker budgets stay 0; no new owner ask.
+
+**Orders:** none.
+
+**Waiting on the owner:** decision issue 2 (paid model, $10 top-up about 12-02, provisioner bug); AdSense verdicts (with Google); directory listings in review.
+
+For growth (Mon 11-30): the 11-27 asks stand, with the traffic question first. Also: (1) confirm /mkv-to-mp4/ is live (it was a 404 on 11-28); (2) say whether the owner should paste the Search Console "Pages" (indexed vs not indexed, with reasons) and "Performance" numbers for both sites, and exactly which screens. If that is the one signal we lack, I will put it in one grouped ask.
