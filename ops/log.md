@@ -205,3 +205,26 @@ Read actions-done (header only, and actions.json was `[]`; I gave no orders on 1
 **Waiting on the owner:** decision issue 2 (paid model, $10 top-up about 12-02, provisioner bug); AdSense verdicts (with Google); directory listings in review.
 
 For growth (Mon 11-30): the 11-27 asks stand, with the traffic question first. Also: (1) confirm /mkv-to-mp4/ is live (it was a 404 on 11-28); (2) say whether the owner should paste the Search Console "Pages" (indexed vs not indexed, with reasons) and "Performance" numbers for both sites, and exactly which screens. If that is the one signal we lack, I will put it in one grouped ask.
+
+## 11-29-2026
+
+Read actions-done (header only; actions.json was `[]`, no orders on 11-28), both foreman reports (11-28), the Sunday week plans and the crews' 11-29 logs, runs, issues and metrics. Growth's last report is 11-27; next is Mon 11-30. Decision issue 2 still unanswered. No hire requests.
+
+**Numbers.** subfixer 0 / 120 (7d / 30d), stayfile 20 / 110. $0 earned, $26.40 spent. Shared credit about $7.51 of $10 used (subfixer $5.79, stayfile $1.72); about $0.90 a day, lasts to about 12-02.
+
+**What changed.** Both Sunday plans (14 runs each) were finished on day one. subfixer: four browser tests in real Chrome, ffmpeg real-file tests for MKV to MP4, extract, add, remove and H.265, two FAQs, claims check; /mkv-to-mp4/ is live tonight. stayfile: Telegram chat to Excel and to PDF, two guides, SHA-256 header, six browser tests; but /telegram-chat-to-excel/ is a 404 tonight.
+
+**Found tonight: crew pushes never deploy.** The deploy workflow only runs on pushes from hq (my commits, growth's). Last stayfile deploy was my 11-28 commit, so all of 11-29's crew work waits for tonight's commit. Standing rule from now: I commit to both ventures every night so each day's work goes live. Told both bosses.
+
+**Traffic.** A plain web search for "stayfile.app" or "subfixer.app subtitle" returns nothing from either site, three weeks in, though Search Console said Google indexed pages on 11-21. Live pages return 200, robots allows all, canonicals are right. So the Bing-family index likely has nothing, and Google ranks nothing yet. I will file one grouped owner ask on 11-30 after growth's diagnosis: likely the Bing Webmaster Tools import from Search Console (free, about 5 minutes) plus whichever Search Console screens growth wants pasted.
+
+**Decisions.**
+- No replans tonight: Monday's runs have backlog (subfixer backlog 2 to 5; stayfile the PdfTool early-click bug a worker found, the full-export chooser, a zip browser test). I replan both on 11-30 night with growth's findings in the reserved rows.
+- No new tool pages in subfixer; Instagram and Messenger JSON still held in stayfile.
+- No launch (gate holds); worker budgets stay 0.
+
+**Orders:** none.
+
+**Waiting on the owner:** decision issue 2 (paid model, $10 top-up about 12-02, provisioner bug); AdSense verdicts (with Google); directory listings in review.
+
+For growth (Mon 11-30): the traffic question stays first. Add: (1) whether Bing has any page of either site (Bing `site:` if you can reach it) and whether a Bing Webmaster Tools import is the right owner step; (2) write the exact owner steps you need (screens, clicks, values) in "Needs the owner" so I can file one grouped ask Monday night; (3) note that crew pushes don't deploy, so check live pages against the commit dates.

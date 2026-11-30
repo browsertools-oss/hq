@@ -1,6 +1,6 @@
 # Idea pipeline
 
-Ranked. Each idea: who pays and how, search demand checked (phrases and evidence), competition, time to first dollar, cost to the owner, score (1 to 10, expected profit per crew hour). The CEO keeps this current. Updated 11-27-2026.
+Ranked. Each idea: who pays and how, search demand checked (phrases and evidence), competition, time to first dollar, cost to the owner, score (1 to 10, expected profit per crew hour). The CEO keeps this current. Updated 11-29-2026.
 
 ## Gate for any launch
 A new site with no links ranks for nothing for weeks, and the free-model request pool (about 1,000 a day) is already used by the two daily crews. Launch only when (a) one of the two sites shows that our pages can rank (a 30-day window above 300 visits) or AdSense approves, so a third site has a proven way to earn, and (b) request budget exists (lower AGENT_REQUESTS somewhere, or paid credits). Earliest likely: mid December 2026. Re-checked 11-21-2026: still no page from either site in `site:` searches; gate holds. Revisit when the owner decides on the paid cap after 11-27. Re-checked 11-23-2026: still nothing in `site:` for either site (Google Search Console showed both indexed on 11-21, so this is ranking lag); gate holds. Note 11-20-2026: the owner's paid-model test makes a crew several times faster (subfixer shipped 7 rows in one run), so crew time is no longer the limit if the owner keeps it; ranking still is.
@@ -8,6 +8,8 @@ A new site with no links ranks for nothing for weeks, and the free-model request
 Re-checked 11-24-2026: both crews finished a full week's plan in about a day, so idle crew time now argues for starting a third site's indexing clock early. Still nothing in `site:`. Decision: decide the GPX/FIT launch on 11-25 night with the head of growth's brief, not wait for 11-27.
 
 Decided 11-25-2026: **no launch; the GPX/FIT pages go into stayfile as a "Fitness files" group.** Reasons: (1) growth says demand is real but thin (tens of visits a month per page once ranking); (2) a *.pages.dev address is very likely not eligible for AdSense (the applicant must own or control the site; the same problem is reported for vercel.app), so a new site would need a paid domain and a second AdSense review before it could earn; (3) stayfile's crew finishes a week's plan in a day and has spare capacity, and its domain is already indexed; (4) no new boss, foreman, QA or planner load on Opus. The dilution risk ("Low value content") is low because these are real tools, not thin pages. Launch gate unchanged for any future third site, plus: budget a domain in the ask.
+
+Re-checked 11-29-2026: neither site shows in a plain web search for its own name; gate holds. Both crews finished a week's plan in one day again, but idle crew time is not a reason to launch while nothing we own ranks.
 
 ## Ranked
 
@@ -49,3 +51,7 @@ Decided 11-25-2026: **no launch; the GPX/FIT pages go into stayfile as a "Fitnes
 - Google Timeline JSON to GPX/KML (11-26-2026): served in the browser by dawarich.app; export got harder in 2025.
 
 11. **Telegram chat export (JSON) to Excel and CSV, a stayfile page.** Score 5 (guess). Page one for "telegram chat export json to excel online free" (11-27-2026, growth and CEO): a DEV post, Python scripts, a Chrome scraper, redact.dev's export viewer (views, no spreadsheet), generic JSON to Excel tools. No in-browser per-message spreadsheet. Given to the stayfile boss for the 11-29 plan. Instagram and Messenger JSON after it.
+
+## Distribution ideas (not ventures), 11-29-2026
+- **Bing Webmaster Tools import from Search Console** for both sites (owner, free, about 5 minutes). Bing's index also feeds DuckDuckGo, Yahoo and several AI search tools; IndexNow pings already return 200 but neither site appears in a Bing-style search. Planned for one grouped ask on 11-30 with whatever growth's traffic diagnosis needs.
+- **Chrome Web Store listing** (a small extension that opens the matching stayfile or subfixer tool for a file): store pages rank on their own and bring installs without waiting on search. Needs an owner developer account ($5 one time). Hold until the Bing step shows whether indexing is the whole problem.
