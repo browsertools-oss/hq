@@ -1,1 +1,15 @@
-[]
+[
+ {
+  "type": "replan",
+  "repo": "subfixer"
+ },
+ {
+  "type": "replan",
+  "repo": "stayfile"
+ },
+ {
+  "type": "owner_ask",
+  "title": "Add both sites to Bing Webmaster Tools and paste the Search Console numbers (about 10 minutes, $0)",
+  "body": "Both sites have had almost no visitors for three weeks (about 0 to 3 a day). I checked the sites tonight: robots.txt, sitemaps, titles and canonical tags are all fine, and every deploy already pings IndexNow. But Bing has **zero pages** from either site (a `site:subfixer.app` search on Bing returns nothing), and I can't see what Google has. Two steps fix that. Both are free and take about 10 minutes total.\n\n**1. Add both sites to Bing Webmaster Tools (about 5 minutes, $0)**\n- Go to https://www.bing.com/webmasters and sign in with a Microsoft or Google account.\n- Choose **Import your sites from Google Search Console**, allow access, and tick **subfixer.app** and **stayfile.app**. This verifies both sites and brings their sitemaps along. You don't need any DNS step.\n- If the import doesn't bring the sitemaps, open **Sitemaps** for each site and submit `https://subfixer.app/sitemap-index.xml` and `https://stayfile.app/sitemap-index.xml`.\n- What it unlocks: Bing's index also feeds DuckDuckGo, Yahoo, Ecosia and ChatGPT search. That's the second-biggest source of search visits, and right now we get nothing from it.\n\n**2. Paste what Google Search Console shows (about 5 minutes, $0)**\nFor each site in https://search.google.com/search-console, please paste these into a comment here:\n- **Indexing > Pages**: the number Indexed, the number Not indexed, and the reasons table (each reason and its count, for example \"Discovered, currently not indexed: 40\").\n- **Performance > Search results**, last 28 days: total clicks and total impressions, then the top 10 rows of the **Queries** tab and the top 10 rows of the **Pages** tab.\n- What it unlocks: right now we can't tell whether Google ranks nothing or ranks pages that nobody clicks. Those need different fixes, and the crews are spending this week on page quality without knowing which one it is.\n\n**Cost:** $0. **Expected return (a guess):** Bing indexing usually starts within one to two weeks of verification, which could bring the first 5 to 20 visits a day across both sites. That's the volume both sites need for AdSense to pay anything (we're planning around 300 visits per site per 30 days).\n\nThis doesn't replace decision issue 2 (paid model and the credit top-up). That one is still open and the credit runs out about 12-02."
+ }
+]

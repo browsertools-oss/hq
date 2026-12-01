@@ -1,6 +1,6 @@
 # Chain of command
 
-Updated 11-29-2026. No change: no hired workers in either venture, no third venture. The model test ended 11-27; the owner's answer on keeping DeepSeek on both crews (decision issue 2) is pending.
+Updated 11-30-2026. No change: no hired workers in either venture, no third venture. Decision issue 2 (DeepSeek on both crews) still pending. Note: the head of growth's 11-30 run hit the Claude subscription usage limit and did not run; next run Wed 12-02.
 
 1. CEO (Opus, nightly 10pm Pacific, here in hq): company direction, new ventures, new money streams, each venture's goal and worker budget (ops/ceo-notes.md in each venture), approves hires, orders replans.
 2. Head of growth (Opus, Mon, Wed, Fri 8pm Pacific, here in hq): search research, links between ventures, free growth channels. Reports to the CEO in ops/growth.md; briefs bosses in each venture's ops/growth-brief.md.
