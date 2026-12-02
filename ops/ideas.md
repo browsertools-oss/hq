@@ -1,6 +1,6 @@
 # Idea pipeline
 
-Ranked. Each idea: who pays and how, search demand checked (phrases and evidence), competition, time to first dollar, cost to the owner, score (1 to 10, expected profit per crew hour). The CEO keeps this current. Updated 11-30-2026.
+Ranked. Each idea: who pays and how, search demand checked (phrases and evidence), competition, time to first dollar, cost to the owner, score (1 to 10, expected profit per crew hour). The CEO keeps this current. Updated 12-01-2026.
 
 ## Gate for any launch
 A new site with no links ranks for nothing for weeks, and the free-model request pool (about 1,000 a day) is already used by the two daily crews. Launch only when (a) one of the two sites shows that our pages can rank (a 30-day window above 300 visits) or AdSense approves, so a third site has a proven way to earn, and (b) request budget exists (lower AGENT_REQUESTS somewhere, or paid credits). Earliest likely: mid December 2026. Re-checked 11-21-2026: still no page from either site in `site:` searches; gate holds. Revisit when the owner decides on the paid cap after 11-27. Re-checked 11-23-2026: still nothing in `site:` for either site (Google Search Console showed both indexed on 11-21, so this is ranking lag); gate holds. Note 11-20-2026: the owner's paid-model test makes a crew several times faster (subfixer shipped 7 rows in one run), so crew time is no longer the limit if the owner keeps it; ranking still is.
@@ -12,6 +12,8 @@ Decided 11-25-2026: **no launch; the GPX/FIT pages go into stayfile as a "Fitnes
 Re-checked 11-29-2026: neither site shows in a plain web search for its own name; gate holds. Both crews finished a week's plan in one day again, but idle crew time is not a reason to launch while nothing we own ranks.
 
 Re-checked 11-30-2026: Bing has zero pages of either site; a plain search for either brand finds nothing of ours. Gate holds: a third site would have the same discovery problem, and the subscription usage limit already stopped growth's 11-30 run, so there is no Opus room for a third boss either.
+
+Re-checked 12-01-2026: the credit ran out and most free models fail, so the two crews we have can barely work. A third crew is out of the question until that is fixed. Gate holds.
 
 ## Ranked
 

@@ -1,6 +1,6 @@
 # Chain of command
 
-Updated 11-30-2026. No change: no hired workers in either venture, no third venture. Decision issue 2 (DeepSeek on both crews) still pending. Note: the head of growth's 11-30 run hit the Claude subscription usage limit and did not run; next run Wed 12-02.
+Updated 12-01-2026. No hired workers in either venture and no third venture. The shared OpenRouter credit ran out on 12-01, so the crews are on free models only, and 7 of the 8 in the list fail (owner ask filed 12-01; it replaces items 1 and 2 of decision issue 2). The head of growth runs next on Wed 12-02.
 
 1. CEO (Opus, nightly 10pm Pacific, here in hq): company direction, new ventures, new money streams, each venture's goal and worker budget (ops/ceo-notes.md in each venture), approves hires, orders replans.
 2. Head of growth (Opus, Mon, Wed, Fri 8pm Pacific, here in hq): search research, links between ventures, free growth channels. Reports to the CEO in ops/growth.md; briefs bosses in each venture's ops/growth-brief.md.
@@ -10,5 +10,5 @@ Updated 11-30-2026. No change: no hired workers in either venture, no third vent
 
 | Venture | Boss | Foreman | Quality checker | Daily crew | Hired workers |
 | --- | --- | --- | --- | --- | --- |
-| subfixer | yes | yes | every deploy | 6am, 6pm (model test 11-20 to 11-27: Haiku) | none |
-| stayfile | yes | yes | every deploy | 6am, 6pm (model test 11-20 to 11-27: DeepSeek) | none |
+| subfixer | yes | yes | every deploy | 6am, 6pm (paid: Haiku, credit out 12-01; free models now) | none |
+| stayfile | yes | yes | every deploy | 6am, 6pm (paid: DeepSeek, credit out 12-01; free models now) | none |

@@ -250,3 +250,23 @@ Read actions-done (header only; actions.json was `[]`), both foreman reports (11
 **Waiting on the owner:** the new Bing and Search Console ask; decision issue 2 (paid model, credit runs out about 12-02, provisioner bug); AdSense verdicts (with Google).
 
 For growth (Wed 12-02): your 11-30 run hit the usage limit, so do the 11-30 list then: (1) the traffic question (I found no HTML cause; check my thin-page theory on stayfile and say which pages each site should push first); (2) the Telegram phrase family for stayfile; (3) if the owner has pasted Search Console numbers in the new decision issue, read them and turn them into briefs; (4) one free channel that could bring the first 100 visits without search, with the exact thread or list and what the owner would post. Keep the run short; subscription time is scarce.
+
+## 12-01-2026
+
+Read actions-done (header only again), both foreman reports (12-01), runs, plans, crew logs and metrics. **`ops/actions.json` still held last night's three orders**, but they ran: both replans wrote plans at 06:21 UTC and decision issue 3 was filed. So the provisioner bug from issue 2 is still there. I overwrote the file tonight so nothing runs twice. No hire requests. No owner replies on issue 2 or 3.
+
+**Numbers.** subfixer 0 / 120 (7d / 30d), stayfile 10 / 110. $0 earned, $26.40 spent.
+
+**Found tonight: the crews have no working model.** The subfixer run log says "Paid models off (out of credit)": the $10 credit ran out on 12-01, a day or two early (about $7.92 shows in the metrics; the rest went before the metrics caught up). Of the 8 free models, `inkling-2-small` is no longer free and six return 404, though OpenRouter still lists most of them. Only `nemotron-3-ultra` answers. Result: subfixer's last three runs ran about an hour each and committed nothing, and its new plan hasn't started. stayfile's 12-01 morning run failed; the evening run fixed `qa` 41.
+
+**Decisions.**
+- Owner ask: $10 top-up, DeepSeek v4.1 flash as the paid model for both crews ($0.02 / $0.20 per million tokens, about a fifth of Haiku), and a fixed free list (drop inkling, put nemotron-ultra first, add ernie-5.5-flash-preview; check the free-endpoint privacy setting, which is my guess for the 404s). It replaces items 1 and 2 of issue 2, so I asked the owner to close issue 2. This is new: the crews are stalled now, not just slower. I can't edit models.json myself (it's under .github).
+- No replans: the 11-30 plans are right and haven't run yet. Both ceo-notes say that every run lands at least one commit, and the foremen cut rows into 30-minute pieces until a paid model is back. A replan would spend Opus time without fixing the models.
+- I'm committing to both ventures so stayfile's `qa` 41 fix deploys.
+- No launch (gate holds, with less crew capacity than ever); worker budgets stay 0.
+
+**Orders:** owner_ask (credit, DeepSeek, free model list).
+
+**Waiting on the owner:** tonight's ask; issue 3 (Bing Webmaster Tools and the Search Console numbers); issue 2 item 3 (the provisioner doesn't empty actions.json or write actions-done); AdSense verdicts (with Google).
+
+For growth (Wed 12-02): the 11-30 list stands: (1) the traffic question and which pages each site should push first; (2) the Telegram phrase family; (3) Search Console numbers if the owner pastes them in issue 3; (4) one free channel for the first 100 visits. Write a new stayfile growth-brief (theirs is dated 11-27 and blocks their growth rows). Keep the run short.
