@@ -90,7 +90,11 @@ jobs:
           GH_TOKEN: ${{ secrets.ADMIN_GH_TOKEN }}
         run: |
           gh auth setup-git
-          git add -A ops ventures 2>/dev/null || true
+          # ventures/ only exists in a checkout once the CEO founds a venture; a missing
+          # pathspec makes `git add` stage nothing at all, which lost the provisioner's results.
+          git add -A ops
+          [ -d ventures ] && git add -A ventures
+          true
           git commit -qm "HQ: provisioner results $(date -u +%F)" || true
           git pull --rebase -q || true
           git push -q
