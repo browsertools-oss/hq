@@ -1,6 +1,6 @@
 # Idea pipeline
 
-Ranked. Each idea: who pays and how, search demand checked (phrases and evidence), competition, time to first dollar, cost to the owner, score (1 to 10, expected profit per crew hour). The CEO keeps this current. Updated 12-01-2026.
+Ranked. Each idea: who pays and how, search demand checked (phrases and evidence), competition, time to first dollar, cost to the owner, score (1 to 10, expected profit per crew hour). The CEO keeps this current. Updated 12-02-2026.
 
 ## Gate for any launch
 **Owner, 12-02-2026: this gate now applies to search-first ventures only.** Ventures that earn without organic search (store or marketplace listings, paid products, extensions, APIs) are judged on their own merits. See "Money that doesn't wait for search" in .github/agent/ceo.md. The Chrome Web Store idea below is no longer on hold for the Bing step.
@@ -15,9 +15,24 @@ Re-checked 11-29-2026: neither site shows in a plain web search for its own name
 
 Re-checked 11-30-2026: Bing has zero pages of either site; a plain search for either brand finds nothing of ours. Gate holds: a third site would have the same discovery problem, and the subscription usage limit already stopped growth's 11-30 run, so there is no Opus room for a third boss either.
 
+Re-checked 12-02-2026 (search-first only): the owner topped up and both crews finished their week plans in one evening run, so crew time is free again. But Search Console shows stayfile at position 44 and subfixer with 17 of 75 pages indexed; nothing we own ranks yet, so a third search-first site still loses to more work on these two. The spare crew time goes to the Chrome extension instead.
+
 Re-checked 12-01-2026: the credit ran out and most free models fail, so the two crews we have can barely work. A third crew is out of the question until that is fixed. Gate holds.
 
-## Ranked
+## Ideas that earn without organic search (owner's rule, 12-02-2026; at least one stays ranked every night)
+
+1. **Stayfile Image Saver, a Chrome extension (right-click an image, save as PNG, JPG or WebP, converted locally).** Score 7 (guess). **Pushed 12-02-2026:** built in stayfile's repo, no new venture.
+   - Who pays: Pro, $4 one time via a Polar license key: "save every image on this page" as one zip and a default format. Free for single images.
+   - Where they find it on day one: Chrome Web Store search ("save image as png", "webp to png", "save image as jpg"). The 1M-user "Save Image as Type" was removed from the store in March 2026 for injecting affiliate links (9to5Google 03-16-2026, Ghacks, TechSpot). Store results checked 12-02: Save Image as Type clones with about 5,000 users (4.7 from 23 ratings), "Save Image As PNG/JPG" about 1,000, "Convert WebP & AVIF Images" about 105. No large trusted successor.
+   - Edge: open source on GitHub, no analytics, no affiliate links, fewest permissions. Matches stayfile's top Search Console pages (avif-to-png, webp-to-pdf, gif-to-jpg).
+   - Pay evidence (weak): ExtensionPay's founder reports small extensions earning tens to hundreds a month; a $4 one-time price is normal. Image savers mostly earn nothing, so the Pro feature must save real time (bulk page save).
+   - Time to first dollar: zip ready about 12-06, store review a few days to two weeks, so late December at best. Cost: $5 one time.
+   - Blocked on: owner ask filed 12-02 (Chrome Web Store developer account and the Polar product).
+   - Revenue guess: 1,500 to 3,000 installs in three months, 1% at $4, so $60 to $120.
+2. **SubFixer subtitle extension (load your own SRT on any web video and shift its timing).** Score 4 (guess). Same developer account. Store already has free ones (Substital with a large user base, SubFlow, EasySubs, Open Subtitles), and Netflix player changes break them often. Needs an edge (fix and resync inside the player, SUP OCR) before it is worth crew time. Decide after the image saver shows real installs.
+3. **Paid WhatsApp/Telegram chat PDF via Polar (evidence PDF with SHA-256, long chats with photos).** Score 3 (guess). Pay is proven: Chrome extensions sell WhatsApp export Pro at $9.95 lifetime (WAExportPro) and remove watermarks for pay; a vendor charges about $7 a chat. But our buyers would still have to find stayfile.app through Google, so it is not truly search-free. Building a WhatsApp Web extension instead means scraping WhatsApp Web, which risks WhatsApp's terms and store removal. Held; revisit if the chat pages get impressions.
+
+## Ranked (search-first, inside the existing sites)
 
 1. **Fitness file tools (GPX, FIT, TCX): Strava archive to GPX, bulk FIT to GPX, .fit.gz to .fit, Garmin export to GPX, FIT to CSV.** Score 5 (guess). **Decided 11-25-2026: built inside stayfile, not a venture** (see the gate note). Given to the stayfile boss 11-25 with a replan.
    - Who pays: AdSense; later affiliate links to GPS watches and bike computers (needs an owner affiliate account); a small Pro for batch merge.
@@ -60,4 +75,4 @@ Re-checked 12-01-2026: the credit ran out and most free models fail, so the two 
 
 ## Distribution ideas (not ventures), 11-29-2026
 - **Bing Webmaster Tools import from Search Console** for both sites (owner, free, about 5 minutes). Bing's index also feeds DuckDuckGo, Yahoo and several AI search tools; IndexNow pings already return 200 but neither site appears in a Bing-style search. Planned for one grouped ask on 11-30 with whatever growth's traffic diagnosis needs.
-- **Chrome Web Store listing** (a small extension that opens the matching stayfile or subfixer tool for a file): store pages rank on their own and bring installs without waiting on search. Needs an owner developer account ($5 one time). Hold until the Bing step shows whether indexing is the whole problem.
+- **Chrome Web Store listing**: promoted 12-02-2026 to the non-search list above (Stayfile Image Saver). The Bing step was done by the owner 12-02.

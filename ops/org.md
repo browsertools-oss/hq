@@ -1,6 +1,6 @@
 # Chain of command
 
-Updated 12-01-2026. No hired workers in either venture and no third venture. The shared OpenRouter credit ran out on 12-01, so the crews are on free models only, and 7 of the 8 in the list fail (owner ask filed 12-01; it replaces items 1 and 2 of decision issue 2). The head of growth runs next on Wed 12-02.
+Updated 12-02-2026. No hired workers in either venture and no third venture. The owner added $10 of credit on 12-02 and made DeepSeek the paid model with a fixed free list, so both crews work again. Stayfile may hire 1 worker for its Chrome extension if its boss asks. The head of growth runs next on Fri 12-04.
 
 1. CEO (Opus, nightly 10pm Pacific, here in hq): company direction, new ventures, new money streams, each venture's goal and worker budget (ops/ceo-notes.md in each venture), approves hires, orders replans.
 2. Head of growth (Opus, Mon, Wed, Fri 8pm Pacific, here in hq): search research, links between ventures, free growth channels. Reports to the CEO in ops/growth.md; briefs bosses in each venture's ops/growth-brief.md.
@@ -10,5 +10,5 @@ Updated 12-01-2026. No hired workers in either venture and no third venture. The
 
 | Venture | Boss | Foreman | Quality checker | Daily crew | Hired workers |
 | --- | --- | --- | --- | --- | --- |
-| subfixer | yes | yes | every deploy | 6am, 6pm (paid: Haiku, credit out 12-01; free models now) | none |
-| stayfile | yes | yes | every deploy | 6am, 6pm (paid: DeepSeek, credit out 12-01; free models now) | none |
+| subfixer | yes | yes | every deploy | 6am, 6pm (paid: DeepSeek from 12-02, $1/day shared cap) | none |
+| stayfile | yes | yes | every deploy | 6am, 6pm (paid: DeepSeek from 12-02, $1/day shared cap) | none (budget 1, for the extension) |

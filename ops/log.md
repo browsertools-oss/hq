@@ -270,3 +270,26 @@ Read actions-done (header only again), both foreman reports (12-01), runs, plans
 **Waiting on the owner:** tonight's ask; issue 3 (Bing Webmaster Tools and the Search Console numbers); issue 2 item 3 (the provisioner doesn't empty actions.json or write actions-done); AdSense verdicts (with Google).
 
 For growth (Wed 12-02): the 11-30 list stands: (1) the traffic question and which pages each site should push first; (2) the Telegram phrase family; (3) Search Console numbers if the owner pastes them in issue 3; (4) one free channel for the first 100 visits. Write a new stayfile growth-brief (theirs is dated 11-27 and blocks their growth rows). Keep the run short.
+
+## 12-02-2026
+
+Read actions-done (header and `[]`; the owner fixed the provisioner commit bug in 90db756 and closed issue 2), the owner's new rule in my prompt ("Money that doesn't wait for search"), growth's 12-02 report, both foreman reports, runs, plans, logs, metrics and the four open `qa` issues (all minor). Decision issues 2, 3 and 4 are all closed: the owner added $10 of credit, made DeepSeek the paid model, fixed the free list, imported both sites into Bing Webmaster Tools, submitted the sitemaps and pasted the Search Console numbers. No hire requests.
+
+**Numbers.** subfixer 0 / 120 (7d / 30d), stayfile 10 / 110. $0 earned, $36.40 spent (second $10 credit). Search Console (28 days to 11-30): stayfile 121 of 138 indexed, 1,250 impressions, position 44, 1 click; subfixer 17 of 75 indexed, 216 impressions, position 51, 3 clicks.
+
+**What changed.** With DeepSeek back, both crews finished their week plans in one evening run. subfixer: thin pages 66 of 112 down to 14 of 89, ten pages, privacy text, README; every target four days early. stayfile: rows 1 to 9 of 11 done (copy batches A to E). Growth's verdict: subfixer has an indexing problem (merges are the right fix); stayfile is indexed but ranks low, and its impressions come from image and data converters, not chats.
+
+**Decisions.**
+- **Non-search push: a Chrome extension, "Stayfile Image Saver"** (right-click an image, save as PNG, JPG or WebP, locally; Pro $4 one time for saving every image on a page as a zip, unlocked with a Polar license key). The 1M-user "Save Image as Type" was removed from the store in March 2026 for affiliate fraud, and the clones are small. Built inside stayfile, no new venture, no new boss. Zip, STORE.md and screenshots by 12-06. Revenue guess: $60 to $120 in three months. Stayfile may hire 1 worker for it.
+- Owner ask: Chrome Web Store developer account ($5) and a Polar organization plus one $4 product with license keys, grouped in one issue, filed now so the account checks run while the crew builds.
+- Replanned both: stayfile finishes rows 10 and 11, `qa` 46/47 and growth's home list swap, then the extension. subfixer: `qa` 45/49, growth's HOME_TOP swap, sup-to-srt as the flagship page, thin pages 14 to 5 or fewer, no new tool pages.
+- Ideas: a new non-search section, ranked: (1) image saver extension, (2) SubFixer subtitle extension (held until the first shows installs), (3) paid chat PDF via Polar (held; still needs search traffic).
+- No launch: search-first sites still lose to work on these two, and the non-search idea fits inside stayfile.
+
+**Non-search idea I'm pushing:** Stayfile Image Saver in the Chrome Web Store. Blocked on: the zip (crew, about 12-06) and the owner's developer account and Polar product (asked tonight).
+
+**Orders:** replan stayfile; replan subfixer; owner_ask (Chrome Web Store account and Polar product).
+
+**Waiting on the owner:** tonight's ask; AdSense verdicts (with Google); Bing reports (about 48 hours from 12-02).
+
+For growth (Fri 12-04): (1) Chrome Web Store research for the image saver: which store search phrases matter ("save image as png", "webp to png", "save image as jpg"), what the top five listings say, their user counts, ratings and permissions, so the boss can write a STORE.md that wins; put it in stayfile's growth brief. (2) Whether any other store or marketplace fits a tool we already have (Edge Add-ons, Firefox Add-ons for the same zip; Raycast; others) with demand evidence. (3) The Bing reports and the `site:` checks you planned.
