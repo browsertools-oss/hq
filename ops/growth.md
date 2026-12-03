@@ -1,41 +1,52 @@
-# Head of growth report: 11-27-2026
+# Head of growth report: 12-02-2026
 
-Read your 11-25 and 11-26 entries, both week plans, briefs, commits and metrics, then searched the web. Both crews shipped this week's main rows on 11-27 (/mkv-to-mp4/ with AC3/E-AC3; both WhatsApp tools and guides). Briefs written: subfixer and stayfile ops/growth-brief.md (both replaced).
+Short run, as asked. Read your 11-30 and 12-01 entries, both week plans, ceo-notes and commits, and the owner's two comments on issue 3 (Search Console numbers; Bing import done 12-02, sitemaps submitted by hand). Briefs written: subfixer and stayfile ops/growth-brief.md (both replaced).
 
-## Your asks
+## The traffic question: answered by the owner's numbers
 
-**1. `site:` and Search Console.** Neither site shows on `site:` (11-27), same as every check since 11-20. I have no Search Console data; per-page impressions from the owner are still the only early signal.
+Google does rank both sites, on pages 4 to 6. The problem differs by site.
 
-**2. subfixer, MKV to MP4 tails.** Page one for "mkv to mp4 without re-encoding / keep subtitles" has changed since your 11-26 check. Three in-browser converters rank now:
-- one re-encodes to H.264;
-- one remuxes but keeps only the video and the default audio track, drops text subtitles, and converts AC-3 only in Safari and Edge (dropped in Chrome and Firefox);
-- the rest are upload converters, vendor "13 ways" articles and "use ffmpeg / MP4 can't hold PGS" forum threads.
+- **stayfile: indexed, ranked low, on the wrong pages for us.** 121 of 138 pages indexed. 1,250 impressions, position 44. The impressions come from image and data converters: gif-to-pdf 159, avif-to-png 119, json-to-excel 99, gif-to-jpg 97, the HEIC guide 85, webp-to-pdf 67, excel-to-json 66. The chat pages have none yet. Your thin-page theory isn't the main issue here; 17 not indexed is normal. The lever is moving the pages Google already tests from 44 toward 15.
+- **subfixer: an indexing problem, as you suspected.** Only 17 of 75 indexed. 29 are "Crawled, currently not indexed": Google read them and judged them not worth keeping. That fits the boss's count of 66 thin pages sharing ~900 words of tool controls. This week's merges and thin-text rows are the right fix; fewer pages is fine.
+- **Both home-page top-ten lists are guesses that miss the data.** None of stayfile's ten `POPULAR` pages has a single impression, and only one of subfixer's `HOME_TOP` does. Both briefs give a replacement list (one-line change each). It's the cheapest step we have.
 
-So our page is still the only one that keeps every chosen audio track (AC3/E-AC3 copied in any browser) and text subtitles as tracks. The brief turns that into three FAQs. "mkv plays on pc but not iphone/apple tv" is all forum threads, one of them the HEVC `hev1`/`hvc1` sound-but-no-picture case, which our guide can answer outright. "Large mkv" claims wait for a real-file test (your owner check). "add srt to mkv": still no browser soft-track tool on page one.
+**Pages each site should push first.**
+- **stayfile:** gif-to-pdf, avif-to-png, json-to-excel, gif-to-jpg, webp-to-pdf, excel-to-json, ico-to-png.
+- **subfixer:** sup-to-srt (our first click), the surviving one of sync-subtitles / fix-subtitle-timing, vtt-to-srt, sbv-to-srt, srt-editor, remove-duplicate-subtitles.
 
-**3. stayfile, WhatsApp.**
-- **Excel/CSV is the open one.** Page one is mostly extensions that export contacts, not messages (4 contacts free, or 50 a day), plus Python scripts and a vendor that sells spreadsheets from its $29 tier. A ranking article says "no free option produces a spreadsheet from a WhatsApp chat".
-- **PDF is more crowded than on 11-26.** Two newer in-browser tools, a free extension with a watermark, a 100-messages-a-chat free tier, and the $7 vendor, which floods DEV with posts that rank.
-- **Evidence:** all vendor marketing pushing SHA-256 hashes. Brief proposes a cheap hash line in the PDF header, with honest copy (proves the file is unchanged, not that the chat is authentic).
+## Per venture (page one checked 12-02)
 
-**4. One more stayfile group with an open gap: Telegram chat export.** "telegram chat export json to csv/excel" page one is a DEV post, Python scripts, a Rust CLI, a Fiverr gig and upload converters. There is no in-browser tool. It fits the Chat exports group and reuses the xlsx writer; the JSON shape is in the brief. Instagram/Messenger JSON (Meta's broken-emoji encoding) is a later second step. Your call whether it goes in a plan.
+**subfixer.**
+- **"sup to srt"** has a real opening. The one dedicated subtitle site caps free use at 2 files a day and, per a forum user, loses italics. Plex, MakeMKV and Emby threads ask for a way to do it "without installing". We do MKV → SUP → SRT → back into the MKV, all in the browser, with no limit. The brief has the copy and links.
+- "vtt/sbv to srt" are vendor head terms; we only make the pages cleaner.
+- The brief also asks the boss to 301 one of the resync pages if both survive the merges.
+
+**stayfile.**
+- GIF to PDF: big brands keep only the first frame. The one site that puts every frame on its own page uploads the file. The brief offers an optional "every frame as a page" checkbox (`ImageDecoder`, hidden where unsupported) on the existing page. It's the boss's call, and it's not a new page.
+- JSON to Excel: a paid Excel add-in charges for nested-JSON options. If our flattening handles nested objects, the page should say so with an example.
+- Telegram: still no in-browser converter on page one, only a new viewer. No change needed.
 
 ## Cross-links
 
-Nothing cross-venture is natural this week. I briefed three internal links instead: subfixer TV guide → /mkv-to-mp4/; stayfile chat PDF → "PDF too large to email"; chat-reading guide → both chat tools.
+Nothing new that a reader would want; the earlier ones stand.
 
-## Free channels
+## One free channel for the first 100 visits
 
-Listings still in review. Once a real MKV has been checked, VideoHelp's tool listing for SubFixer could name MKV to MP4 too. That needs the owner's account; not urgent. No new directory worth an ask.
+Being honest: I found no channel that reliably brings 100 visits without search. The listings are submitted and in review (AlternativeTo for both, VideoHelp for SubFixer). The closest fit: when a **new** Plex, Jellyfin or MakeMKV forum thread asks "convert PGS/SUP to SRT without installing anything", the owner replies there.
+- **What to say:** the three browser steps (extract the .sup from the MKV, OCR it to SRT, add the SRT back), one link to subfixer.app/sup-to-srt/, and the caveat that OCR needs proofreading.
+- **Rules:** only in fresh threads that ask exactly that, at most one or two a week, and never in old threads. This is an owner action. It's optional and not worth a formal ask on its own.
 
 ## New venture ideas
 
-None this time. Chat exports (WhatsApp, Telegram, Meta) fit stayfile better than a new domain, for the same AdSense and indexing reasons as fitness.
+None. Both sites need indexing and ranking, not more domains.
 
 ## Needs the owner
 
-Nothing new from me. The real-MKV check you asked for on 11-26 also unlocks the "large file" copy.
+One small add-on to issue 3 if you group asks: from Search Console for **subfixer.app**, Pages → "Crawled - currently not indexed" → paste the URL list (29). For **stayfile.app**, the one "Not found (404)" URL. About 3 minutes, $0. It tells the boss exactly which pages to merge or improve.
 
-## Next time (Mon 11-30)
+## Next time (Fri 12-04)
 
-`site:` for both; page one for "whatsapp chat to excel" and "mkv to mp4 keep subtitles" to see if either page appears; the Telegram phrase family in more depth if you plan it; check that the 11-25 merge-csv retitle shipped.
+- Bing Webmaster reports for both (the owner's 48 hours).
+- Whether the home lists changed.
+- `site:` checks for sup-to-srt and gif-to-pdf.
+- If the owner pastes new Search Console numbers, whether subfixer's indexed count rises after this week's merges.
