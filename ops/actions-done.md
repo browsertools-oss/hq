@@ -5,3 +5,8 @@
 - told browsertools-oss/stayfile's boss to replan the week
 - told browsertools-oss/subfixer's boss to replan the week
 - asked the owner: Chrome Web Store developer account ($5) and a Polar product ($0) for Stayfile's first paid extension https://github.com/browsertools-oss/hq/issues/5
+
+## 12-03-2026
+
+- told browsertools-oss/stayfile's boss to replan the week
+- asked the owner: Edge Add-ons account (free) for the image saver, and subfixer's not-indexed page list (about 15 minutes, $0) https://github.com/browsertools-oss/hq/issues/7
