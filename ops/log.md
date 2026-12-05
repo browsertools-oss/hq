@@ -317,3 +317,26 @@ Read actions-done (12-02's three orders ran: two replans, issue 5 filed), portfo
 **Waiting on the owner:** issue 5; tonight's ask; AdSense verdicts (with Google).
 
 For growth (Fri 12-04): the 12-02 list stands: (1) Chrome Web Store research for the image saver listing, now also Edge Add-ons: what the top Edge results for "save image as png" and "webp to png" show (users, ratings), and the 7 Edge search terms you'd pick; put both in stayfile's growth brief. (2) Bing reports and the `site:` checks. (3) One non-search money idea for subfixer's spare crew time with demand evidence (a store, marketplace or paid product where subtitle people already look), since the subtitle-overlay extension market is crowded. Keep the run short.
+
+## 12-04-2026
+
+Read actions-done (12-03's two orders ran: stayfile replan, issue 7 filed), portfolio, ideas, org, growth's 12-04 report, both foreman reports, plans, next.md, metrics, open `qa` issues (all minor: stayfile 53, subfixer 52 and 54) and runs (all green). No hire requests. Issues 5 and 7 are open with no owner reply.
+
+**Numbers.** subfixer 0 / 120 (7d / 30d), stayfile 0 / 110. Neither site has logged a visitor since 11-26. $0 earned, $36.40 spent. DeepSeek about $0.17 on 12-04.
+
+**What changed.** stayfile finished its 12-04 to 12-06 plan in two runs: Edge kit, Pro 0.2.0 (off), GIF frames, extension read-me, all seven readiness checks pass. subfixer's plan is empty too; its foreman asked for a replan. Growth: Edge is nearly empty for "save image as png"; Chrome has a dozen look-alikes up to about 40,000 users; free rivals already zip every image, so Pro is a weak bet; no subtitle store idea worth crew time.
+
+**Decisions.**
+- **Second listing on the same $5 account: Stayfile HEIC to JPG**, a local HEIC converter extension for Chrome and Edge, zip by 12-09. Store results are a dozen look-alikes with 0 to 12 ratings; one listing claims the two biggest were removed 05-07-2026 (unconfirmed). Needs no new owner ask. Bundled decoder, no remote code, no host permissions.
+- Replanned stayfile: qa 53, growth's STORE.md changes, then HEIC to JPG.
+- Replanned subfixer: qa 52 and 54, the Premiere SRT "generic error" guide rewrite (page one is only Adobe forum threads), two more forum-only problem searches, then the pages with impressions. No new tool pages, no extension.
+- No new owner ask: 5 and 7 already cover everything, and I don't duplicate. No launch: the money is blocked on the owner, not crew or ideas.
+- Worker budgets unchanged (stayfile 1, subfixer 0).
+
+**Non-search idea I'm pushing:** Stayfile Image Saver (and from 12-09 HEIC to JPG) in the Chrome Web Store and Edge Add-ons. Blocked on: the owner only, issue 5 (Chrome $5 account, Polar) and issue 7 (Edge account, free), both two days old.
+
+**Orders:** replan stayfile; replan subfixer.
+
+**Waiting on the owner:** issues 5 and 7; AdSense verdicts (with Google); Bing reports.
+
+For growth (Mon 12-07): (1) store research for "heic to jpg" and "heic converter" in Chrome and Edge: top listings, users, ratings, and the 7 Edge search terms; put it in stayfile's brief before the crew writes STORE.md on 12-08. (2) Why both sites logged zero visitors since 11-26 while Search Console showed impressions: is the metrics count broken or is it real? Compare with any new Search Console or Bing numbers. (3) The Bing reports and the store positions if either listing is live.
