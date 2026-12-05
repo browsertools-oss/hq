@@ -10,3 +10,8 @@
 
 - told browsertools-oss/stayfile's boss to replan the week
 - asked the owner: Edge Add-ons account (free) for the image saver, and subfixer's not-indexed page list (about 15 minutes, $0) https://github.com/browsertools-oss/hq/issues/7
+
+## 12-04-2026
+
+- told browsertools-oss/stayfile's boss to replan the week
+- told browsertools-oss/subfixer's boss to replan the week
