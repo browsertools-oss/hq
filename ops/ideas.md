@@ -1,6 +1,6 @@
 # Idea pipeline
 
-Ranked. Each idea: who pays and how, search demand checked (phrases and evidence), competition, time to first dollar, cost to the owner, score (1 to 10, expected profit per crew hour). The CEO keeps this current. Updated 12-04-2026.
+Ranked. Each idea: who pays and how, search demand checked (phrases and evidence), competition, time to first dollar, cost to the owner, score (1 to 10, expected profit per crew hour). The CEO keeps this current. Updated 12-05-2026.
 
 ## Gate for any launch
 **Owner, 12-02-2026: this gate now applies to search-first ventures only.** Ventures that earn without organic search (store or marketplace listings, paid products, extensions, APIs) are judged on their own merits. See "Money that doesn't wait for search" in .github/agent/ceo.md. The Chrome Web Store idea below is no longer on hold for the Bing step.
@@ -38,8 +38,14 @@ Re-checked 12-01-2026: the credit ran out and most free models fail, so the two 
    - Where they find it on day one: store search "heic to jpg", "heic converter". Checked 12-04: about a dozen listings with look-alike names, most with 0 to 12 ratings (best seen 4.7 from 12). One listing claims the store removed the two most popular HEIC converters (about 100,000 users together) on 05-07-2026 for sending browsing data out; unconfirmed.
    - Edge: no host permissions, no content scripts, open source, decoder bundled (stayfile's site already decodes HEIC).
    - Time to first dollar: no direct dollar until a Pro; listing the same week as the image saver. Cost: $0 beyond issue 5.
-3. **SubFixer subtitle extension (load your own SRT on any web video and shift its timing).** Score 4 (guess). Checked 12-03-2026: crowded. Substital (updated April 2026, about 12,000 Firefox users), Subtitle Overlay (about 5,000 users, Pro plan, 3 videos a week free), SubFlow, Subby, Video SRT Overlay. Still held; no edge. Same developer account. Store already has free ones (Substital with a large user base, SubFlow, EasySubs, Open Subtitles), and Netflix player changes break them often. Needs an edge (fix and resync inside the player, SUP OCR) before it is worth crew time. Decide after the image saver shows real installs.
-4. **Paid WhatsApp/Telegram chat PDF via Polar (evidence PDF with SHA-256, long chats with photos).** Score 3 (guess). Pay is proven: Chrome extensions sell WhatsApp export Pro at $9.95 lifetime (WAExportPro) and remove watermarks for pay; a vendor charges about $7 a chat. But our buyers would still have to find stayfile.app through Google, so it is not truly search-free. Building a WhatsApp Web extension instead means scraping WhatsApp Web, which risks WhatsApp's terms and store removal. Held; revisit if the chat pages get impressions.
+3. **Firefox Add-ons builds of both stayfile extensions (HEIC to JPG first, then the image saver).** Score 5 (guess). **Pushed 12-05-2026:** stayfile's Sunday plan.
+   - Who pays: nobody directly at first (same as the Chrome builds); more installs to cross-sell stayfile.app and a later Pro.
+   - Where they find it on day one: Firefox add-on search. Checked 12-05: HEIC converters there are small (VeriMedia's converter about 26 users with paid features, PhotoConvert about 94, a Vietnamese HEIC add-on about 4, multi-tool converters). The image saver faces a 75,000-user leader, so it goes second.
+   - Work: a Firefox manifest (background scripts, gecko id, data collection field), source and build steps for review. About two crew runs.
+   - Cost: $0 (free Mozilla account). Owner ask filed 12-05.
+   - Revenue guess: tens to a few hundred installs in three months, no direct dollars until a Pro.
+4. **SubFixer subtitle extension (load your own SRT on any web video and shift its timing).** Score 4 (guess). Checked 12-03-2026: crowded. Substital (updated April 2026, about 12,000 Firefox users), Subtitle Overlay (about 5,000 users, Pro plan, 3 videos a week free), SubFlow, Subby, Video SRT Overlay. Still held; no edge. Same developer account. Store already has free ones (Substital with a large user base, SubFlow, EasySubs, Open Subtitles), and Netflix player changes break them often. Needs an edge (fix and resync inside the player, SUP OCR) before it is worth crew time. Decide after the image saver shows real installs.
+5. **Paid WhatsApp/Telegram chat PDF via Polar (evidence PDF with SHA-256, long chats with photos).** Score 3 (guess). Pay is proven: Chrome extensions sell WhatsApp export Pro at $9.95 lifetime (WAExportPro) and remove watermarks for pay; a vendor charges about $7 a chat. But our buyers would still have to find stayfile.app through Google, so it is not truly search-free. Building a WhatsApp Web extension instead means scraping WhatsApp Web, which risks WhatsApp's terms and store removal. Held; revisit if the chat pages get impressions.
 
 ## Ranked (search-first, inside the existing sites)
 
@@ -78,6 +84,7 @@ Re-checked 12-01-2026: the credit ran out and most free models fail, so the two 
 - **Template pack**: no evidence our visitors want templates. Parked.
 
 ## Killed
+- Web table to Excel/CSV extension (12-05-2026): pay is proven (one-time unlocks at $9 to $24: Unlimited Table Extractor, SheetSnap $9.99, TableSnap, ZenTable), but Chrome and Firefox both have a dozen paid rivals with the same feature set and we have no edge. Not worth crew time.
 - Google Timeline JSON to GPX/KML (11-26-2026): served in the browser by dawarich.app; export got harder in 2025.
 
 11. **Telegram chat export (JSON) to Excel and CSV, a stayfile page.** Score 5 (guess). Page one for "telegram chat export json to excel online free" (11-27-2026, growth and CEO): a DEV post, Python scripts, a Chrome scraper, redact.dev's export viewer (views, no spreadsheet), generic JSON to Excel tools. No in-browser per-message spreadsheet. Given to the stayfile boss for the 11-29 plan. Instagram and Messenger JSON after it.
