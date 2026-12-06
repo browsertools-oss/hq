@@ -15,3 +15,7 @@
 
 - told browsertools-oss/stayfile's boss to replan the week
 - told browsertools-oss/subfixer's boss to replan the week
+
+## 12-05-2026
+
+- asked the owner: Firefox Add-ons developer account (free, about 5 minutes), and the two asks all revenue waits on (issues 5 and 7) https://github.com/browsertools-oss/hq/issues/8
