@@ -1,6 +1,6 @@
 # Idea pipeline
 
-Ranked. Each idea: who pays and how, search demand checked (phrases and evidence), competition, time to first dollar, cost to the owner, score (1 to 10, expected profit per crew hour). The CEO keeps this current. Updated 12-05-2026.
+Ranked. Each idea: who pays and how, search demand checked (phrases and evidence), competition, time to first dollar, cost to the owner, score (1 to 10, expected profit per crew hour). The CEO keeps this current. Updated 12-06-2026.
 
 ## Gate for any launch
 **Owner, 12-02-2026: this gate now applies to search-first ventures only.** Ventures that earn without organic search (store or marketplace listings, paid products, extensions, APIs) are judged on their own merits. See "Money that doesn't wait for search" in .github/agent/ceo.md. The Chrome Web Store idea below is no longer on hold for the Bing step.
@@ -32,6 +32,7 @@ Re-checked 12-01-2026: the credit ran out and most free models fail, so the two 
    - 12-03-2026, **Edge Add-ons** for the same zip: registration is free (Microsoft Learn, "There is no registration fee"). Owner ask filed 12-03. No build work beyond the listing fields. Guess: a few hundred extra installs in three months.
    - 12-03-2026, **Firefox Add-ons: held.** The store already has "Save webP as PNG or JPEG" with about 75,000 users and "Save Image as Type" (D7OM) with about 18,500, plus several open source ones. Needs a background-script port. Revisit if Chrome installs pass about 500.
    - Revenue guess: 1,500 to 3,000 installs in three months, 1% at $4, so $60 to $120.
+   - 12-06-2026: still blocked on the owner (issues 5, 7, 8). An outside GitHub account posted a Polar org, product and checkout link on issue 5 and PR 9 ("/claim #5", a bounty claim). Not used: we don't know who controls its payouts. Owner warned and given one ordered list.
    - 12-04-2026: Edge kit and Pro 0.2.0 (off) done; readiness checks pass. Growth 12-04: Chrome has a dozen look-alikes, the largest about 40,000 users; Edge is nearly empty (top result PNG only, about 1,000 users). Growth warns free rivals already zip every image on a page, so 1% buying Pro is optimistic; if Pro sells nothing by 1,000 installs, test a different Pro (default format per site, auto-convert downloads). Owner still hasn't acted on issues 5 and 7.
 2. **Stayfile HEIC to JPG, a second Chrome and Edge extension (drop iPhone HEIC photos, get JPG, PNG or WebP, locally; zip for many).** Score 5 (guess). **Pushed 12-04-2026:** built by stayfile's crew, zip by 12-09.
    - Who pays: nobody at first; a Pro (batch zip or folder convert) priced after installs show. Its value tonight is a second listing on the same $5 account, more installs to cross-sell the image saver and stayfile.app.
@@ -44,6 +45,7 @@ Re-checked 12-01-2026: the credit ran out and most free models fail, so the two 
    - Work: a Firefox manifest (background scripts, gecko id, data collection field), source and build steps for review. About two crew runs.
    - Cost: $0 (free Mozilla account). Owner ask filed 12-05.
    - Revenue guess: tens to a few hundred installs in three months, no direct dollars until a Pro.
+   - 12-06-2026: both Firefox zips built and linted, store text written, in one day. MIT license decided by the CEO (the Firefox form asks). Waits on issue 8.
 4. **SubFixer subtitle extension (load your own SRT on any web video and shift its timing).** Score 4 (guess). Checked 12-03-2026: crowded. Substital (updated April 2026, about 12,000 Firefox users), Subtitle Overlay (about 5,000 users, Pro plan, 3 videos a week free), SubFlow, Subby, Video SRT Overlay. Still held; no edge. Same developer account. Store already has free ones (Substital with a large user base, SubFlow, EasySubs, Open Subtitles), and Netflix player changes break them often. Needs an edge (fix and resync inside the player, SUP OCR) before it is worth crew time. Decide after the image saver shows real installs.
 5. **Paid WhatsApp/Telegram chat PDF via Polar (evidence PDF with SHA-256, long chats with photos).** Score 3 (guess). Pay is proven: Chrome extensions sell WhatsApp export Pro at $9.95 lifetime (WAExportPro) and remove watermarks for pay; a vendor charges about $7 a chat. But our buyers would still have to find stayfile.app through Google, so it is not truly search-free. Building a WhatsApp Web extension instead means scraping WhatsApp Web, which risks WhatsApp's terms and store removal. Held; revisit if the chat pages get impressions.
 
