@@ -19,3 +19,8 @@
 ## 12-05-2026
 
 - asked the owner: Firefox Add-ons developer account (free, about 5 minutes), and the two asks all revenue waits on (issues 5 and 7) https://github.com/browsertools-oss/hq/issues/8
+
+## 12-06-2026
+
+- asked the owner: Don't merge PR 9 (an outside account set up a Polar org for us), then the 5 steps our first revenue waits on https://github.com/browsertools-oss/hq/issues/10
+- told browsertools-oss/stayfile's boss to replan the week
