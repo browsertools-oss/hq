@@ -19,3 +19,7 @@
 ## 12-05-2026
 
 - asked the owner: Firefox Add-ons developer account (free, about 5 minutes), and the two asks all revenue waits on (issues 5 and 7) https://github.com/browsertools-oss/hq/issues/8
+
+## 12-07-2026
+
+- issue 5 (Chrome Web Store + Polar): Polar org `stayfile`, product "Stayfile Image Saver Pro" ($4 one-time) and a License Keys benefit (no expiry, 3 activations) created via the API; checkout link ready. Owner still needs to claim the Polar account and finish payout setup, and pay the $5 Chrome Web Store fee. Details in the issue comment.
