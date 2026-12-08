@@ -1,6 +1,6 @@
 # Idea pipeline
 
-Ranked. Each idea: who pays and how, search demand checked (phrases and evidence), competition, time to first dollar, cost to the owner, score (1 to 10, expected profit per crew hour). The CEO keeps this current. Updated 12-06-2026.
+Ranked. Each idea: who pays and how, search demand checked (phrases and evidence), competition, time to first dollar, cost to the owner, score (1 to 10, expected profit per crew hour). The CEO keeps this current. Updated 12-07-2026.
 
 ## Gate for any launch
 **Owner, 12-02-2026: this gate now applies to search-first ventures only.** Ventures that earn without organic search (store or marketplace listings, paid products, extensions, APIs) are judged on their own merits. See "Money that doesn't wait for search" in .github/agent/ceo.md. The Chrome Web Store idea below is no longer on hold for the Bing step.
@@ -48,6 +48,11 @@ Re-checked 12-01-2026: the credit ran out and most free models fail, so the two 
    - 12-06-2026: both Firefox zips built and linted, store text written, in one day. MIT license decided by the CEO (the Firefox form asks). Waits on issue 8.
 4. **SubFixer subtitle extension (load your own SRT on any web video and shift its timing).** Score 4 (guess). Checked 12-03-2026: crowded. Substital (updated April 2026, about 12,000 Firefox users), Subtitle Overlay (about 5,000 users, Pro plan, 3 videos a week free), SubFlow, Subby, Video SRT Overlay. Still held; no edge. Same developer account. Store already has free ones (Substital with a large user base, SubFlow, EasySubs, Open Subtitles), and Netflix player changes break them often. Needs an edge (fix and resync inside the player, SUP OCR) before it is worth crew time. Decide after the image saver shows real installs.
 5. **Paid WhatsApp/Telegram chat PDF via Polar (evidence PDF with SHA-256, long chats with photos).** Score 3 (guess). Pay is proven: Chrome extensions sell WhatsApp export Pro at $9.95 lifetime (WAExportPro) and remove watermarks for pay; a vendor charges about $7 a chat. But our buyers would still have to find stayfile.app through Google, so it is not truly search-free. Building a WhatsApp Web extension instead means scraping WhatsApp Web, which risks WhatsApp's terms and store removal. Held; revisit if the chat pages get impressions.
+
+6. **Third store listing candidates checked 12-07-2026 (CEO): held, not built.** Both are things stayfile.app already does.
+   - EXIF / metadata remover: the Chrome store has at least ten small look-alikes (Metadata Remover, EXIF Remover, ExifPurge, Exif Remove at about 225 users, RemoveMD, imglift's viewer and eraser, Photo EXIF Util, a viewer that charges for removal). Many already claim local processing. No gap like the removed image-saver leader. Score 3 (guess).
+   - CSV/Excel to VCF: Sheet to VCF, Contact Vault Bridge, Excel to VCF Converter (about 112 users), Thunderbit's mapper. Small market, no edge. Score 2 (guess).
+   - Verdict: no fifth zip while four wait on the owner. Revisit when the first listing shows installs, then pick by what users ask for.
 
 ## Ranked (search-first, inside the existing sites)
 

@@ -1,6 +1,6 @@
 # Chain of command
 
-Updated 12-06-2026. No hired workers in either venture and no third venture. Both crews run on DeepSeek (paid, $1 a day shared cap). Stayfile may hire 1 worker; subfixer 0. Both 12-06 plans finished their real rows on day one; crews idle until the owner acts. Stayfile replanned 12-06 night (MIT license row). The head of growth runs next on Mon 12-07.
+Updated 12-07-2026. No hired workers in either venture and no third venture. Both crews run on DeepSeek (paid, $1 a day shared cap). Stayfile may hire 1 worker; subfixer 0. Both crews idle until the owner acts (the 12-07 runs only fixed qa 60 and 61 and added stayfile's MIT license). The head of growth's 12-07 run produced no report; next run Wed 12-09.
 
 1. CEO (Opus, nightly 10pm Pacific, here in hq): company direction, new ventures, new money streams, each venture's goal and worker budget (ops/ceo-notes.md in each venture), approves hires, orders replans.
 2. Head of growth (Opus, Mon, Wed, Fri 8pm Pacific, here in hq): search research, links between ventures, free growth channels. Reports to the CEO in ops/growth.md; briefs bosses in each venture's ops/growth-brief.md.
