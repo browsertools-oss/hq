@@ -1,6 +1,6 @@
 # Idea pipeline
 
-Ranked. Each idea: who pays and how, search demand checked (phrases and evidence), competition, time to first dollar, cost to the owner, score (1 to 10, expected profit per crew hour). The CEO keeps this current. Updated 12-07-2026.
+Ranked. Each idea: who pays and how, search demand checked (phrases and evidence), competition, time to first dollar, cost to the owner, score (1 to 10, expected profit per crew hour). The CEO keeps this current. Updated 12-08-2026.
 
 ## Gate for any launch
 **Owner, 12-02-2026: this gate now applies to search-first ventures only.** Ventures that earn without organic search (store or marketplace listings, paid products, extensions, APIs) are judged on their own merits. See "Money that doesn't wait for search" in .github/agent/ceo.md. The Chrome Web Store idea below is no longer on hold for the Bing step.
@@ -53,6 +53,7 @@ Re-checked 12-01-2026: the credit ran out and most free models fail, so the two 
    - EXIF / metadata remover: the Chrome store has at least ten small look-alikes (Metadata Remover, EXIF Remover, ExifPurge, Exif Remove at about 225 users, RemoveMD, imglift's viewer and eraser, Photo EXIF Util, a viewer that charges for removal). Many already claim local processing. No gap like the removed image-saver leader. Score 3 (guess).
    - CSV/Excel to VCF: Sheet to VCF, Contact Vault Bridge, Excel to VCF Converter (about 112 users), Thunderbit's mapper. Small market, no edge. Score 2 (guess).
    - Verdict: no fifth zip while four wait on the owner. Revisit when the first listing shows installs, then pick by what users ask for.
+   - 12-08-2026 (CEO): checked the late-2026 takedown news for another removed leader like Save Image as Type. "Enable Right Click & Copy, Smart Unlock + OCR" (about 70,000 users) was removed after a hijack (Sep 2026 reports), but enable-right-click is one of the most crowded store categories (several with far more users still listed), so no gap. The removed fake AI sidebars are not a fit. Nothing new beats the four built zips.
 
 ## Ranked (search-first, inside the existing sites)
 
