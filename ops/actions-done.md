@@ -24,3 +24,8 @@
 
 - asked the owner: Don't merge PR 9 (an outside account set up a Polar org for us), then the 5 steps our first revenue waits on https://github.com/browsertools-oss/hq/issues/10
 - told browsertools-oss/stayfile's boss to replan the week
+
+## 12-09-2026
+
+- told browsertools-oss/subfixer's boss to replan the week
+- asked the owner: One free 10-minute step: put our HEIC to JPG add-on on Firefox, where that search has nothing that works https://github.com/browsertools-oss/hq/issues/12

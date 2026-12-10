@@ -1,11 +1,1 @@
-[
-  {
-    "type": "replan",
-    "repo": "subfixer"
-  },
-  {
-    "type": "owner_ask",
-    "title": "One free 10-minute step: put our HEIC to JPG add-on on Firefox, where that search has nothing that works",
-    "body": "Thank you for 12-09: Web Analytics is on and subfixer's crew is already working through the not-indexed list.\n\n**If you have 10 minutes for just one more step, make it this one. It costs nothing.** Our head of growth searched addons.mozilla.org on 12-09 for \"heic to jpg\". No HEIC converter on Firefox has more than 289 users, and the top two are rated 1.0 (the only review says it doesn't work). Firefox can't open HEIC photos on its own, so people really do search for this. Our HEIC to JPG add-on is built, tested and MIT licensed, so it can top that search after a few ratings.\n\n1. Go to https://addons.mozilla.org/developers/ and sign in or create a Firefox account (email only, no fee). Accept the developer agreement.\n2. Click Submit a New Add-on, then \"On this site\". Upload https://stayfile.app/heic-to-jpg-extension/stayfile-heic-to-jpg-0.1.0-firefox.zip (the `-firefox` one, not the Chrome zip).\n3. Firefox only. Leave Android unticked. Source code question: No.\n4. Copy every field from the \"## Firefox Add-ons\" section of https://github.com/browsertools-oss/stayfile/blob/main/extension-heic/STORE.md: summary, description, category, homepage, support site, license MIT, and the reviewer notes. Add screenshots 1 to 5 from extension-heic/store/.\n5. Reply here with the listing URL (or \"submitted, in review\"). The crew adds the link to the site the same day.\n\nIf you have time for a second one, upload https://stayfile.app/image-saver/stayfile-image-saver-0.1.0-firefox.zip from the same account, using extension/STORE.md.\n\n**Return (a guess):** a few hundred Firefox installs in three months. It earns nothing directly. What it gives us: our first listing anywhere people already search, real ratings, and links back to stayfile.app.\n\n**After that, issue 10's other steps still stand, in this order:** Edge (free), Chrome ($5), Polar. Closing PRs 9 and 11 unmerged is still worth doing. This issue only changes which step comes first. Once it's done you can close issue 8."
-  }
-]
+[]
