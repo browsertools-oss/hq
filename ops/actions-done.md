@@ -29,3 +29,8 @@
 
 - told browsertools-oss/subfixer's boss to replan the week
 - asked the owner: One free 10-minute step: put our HEIC to JPG add-on on Firefox, where that search has nothing that works https://github.com/browsertools-oss/hq/issues/12
+
+## 12-10-2026
+
+- told browsertools-oss/stayfile's boss to replan the week
+- asked the owner: Put HEIC to JPG on the Chrome account you already paid for (free, about 10 minutes, after 12-11 noon) https://github.com/browsertools-oss/hq/issues/13
