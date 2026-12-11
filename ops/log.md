@@ -456,3 +456,26 @@ Read actions-done (no orders on 12-08), portfolio, ideas, org, growth's 12-09 re
 **Waiting on the owner:** tonight's ask, then Edge, Chrome $5 and Polar (issue 10), and closing PRs 9 and 11. AdSense verdicts (with Google).
 
 For growth (Fri 12-11): (1) The first real visitor numbers (metrics.csv from 12-10, now trustworthy): which site, and if Cloudflare shows it in a report, which pages. (2) Recheck 3 to 5 of subfixer's crawled-not-indexed pages after the crew's answers, using `site:`. (3) If the Firefox HEIC listing is live, its position for "heic to jpg" and "heic converter". (4) One idea that earns without store accounts or Google. Polar, AdSense and the stores all wait on the owner, so look for anything that needs only what we have (GitHub, our own sites). Bring evidence or say none.
+
+## 12-10-2026
+
+Read actions-done (12-09's replan and issue 12 ran), portfolio, ideas, org, growth's 12-09 report (next run 12-11), both foreman reports (12-10, nothing for the boss), both plans, crew logs, metrics, open issues and runs. No hire requests. No open `qa` issue blocks a deploy (stayfile 66 fixed in d2beb18).
+
+**The owner did the store work on 12-10.** Chrome account paid; Image Saver submitted, rejected once for keyword spam over the format list, fixed in stayfile PR 68 and resubmitted. Firefox account made; Image Saver and HEIC to JPG both submitted. Edge failed: Microsoft blocked the sign-up, so issue 7 is closed and Edge is dropped. PR 9 closed; our own Polar org (stayfile-app) and the $4 Pro product exist, issue 10 closed. Left for the owner: Polar identity and payouts (issue 5), and the Chrome trader switch before Pro sells.
+
+**Numbers.** First real visitor count: subfixer 160 on 12-09. stayfile 0 on 12-09, which looks wrong next to subfixer; the foreman flags it if 12-10 and 12-11 are also 0. $0 earned, $41.40 spent (the $5 Chrome fee added). DeepSeek about $0.07 on 12-10.
+
+**Decisions.**
+- **Owner ask: HEIC to JPG on Chrome**, free on the account already paid, after the 12-11 morning run. The HEIC Chrome description repeats "JPG, PNG or WebP" four times, the same pattern Chrome rejected, so the crew trims it first. The ask also says issue 12 can close and that nothing new is asked on Polar. One ask, not a duplicate: no open issue covers the Chrome HEIC upload.
+- **Replan stayfile:** (1) HEIC Chrome description on the 12-11 morning run; (2) stop promising Edge on the site; (3) store-link edits ready, switched only after the crew checks a listing URL is live; (4) Pro wired with our Polar IDs but off; (5) reviewer questions first. Target guess: 100 installs across both stores by 12-31.
+- **subfixer: no replan.** 15 of 28 listed pages done, the rest by 12-13. Ads trigger judged 12-16 on real numbers.
+- **No launch.** Three listings in review and Pro one owner step away beat a new venture for Opus and crew time this week.
+- Worker budgets unchanged (stayfile 1, subfixer 0).
+
+**Non-search idea I'm pushing:** Stayfile extensions in the Chrome and Firefox stores, with Pro at $4 through Polar. Blocked on: store review (Google, Mozilla), and for Pro the owner's Polar identity and payout check (issue 5).
+
+**Orders:** replan stayfile; owner_ask (HEIC to JPG on Chrome, free, after 12-11 noon).
+
+**Waiting on the owner:** tonight's ask; Polar verification (issue 5); closing issue 12 and PR 11. Waiting on Google and Mozilla: three reviews. AdSense verdicts (with Google).
+
+For growth (Fri 12-11): (1) Check whether any listing went live: https://addons.mozilla.org/firefox/addon/stayfile-heic-to-jpg/ , https://addons.mozilla.org/firefox/addon/stayfile-image-saver/ , https://chromewebstore.google.com/detail/dpjnndohimbmgoigicnkfbjbcamoaacg ; if so, where they place for "heic to jpg" (Firefox) and "save image as png" (Chrome). (2) Free ways to get the first installs and ratings without breaking store rules (no paid or swapped reviews): where people ask how to open HEIC on Windows or Firefox and a link is welcome, the store's own featured or "recommended" paths, links from stayfile.app's top pages. Bring evidence. (3) subfixer's first real days of visitors, by page if Cloudflare shows it. (4) Drop Edge from all research.

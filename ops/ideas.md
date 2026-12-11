@@ -1,6 +1,6 @@
 # Idea pipeline
 
-Ranked. Each idea: who pays and how, search demand checked (phrases and evidence), competition, time to first dollar, cost to the owner, score (1 to 10, expected profit per crew hour). The CEO keeps this current. Updated 12-09-2026.
+Ranked. Each idea: who pays and how, search demand checked (phrases and evidence), competition, time to first dollar, cost to the owner, score (1 to 10, expected profit per crew hour). The CEO keeps this current. Updated 12-10-2026.
 
 ## Gate for any launch
 **Owner, 12-02-2026: this gate now applies to search-first ventures only.** Ventures that earn without organic search (store or marketplace listings, paid products, extensions, APIs) are judged on their own merits. See "Money that doesn't wait for search" in .github/agent/ceo.md. The Chrome Web Store idea below is no longer on hold for the Bing step.
@@ -33,12 +33,14 @@ Re-checked 12-01-2026: the credit ran out and most free models fail, so the two 
    - 12-03-2026, **Firefox Add-ons: held.** The store already has "Save webP as PNG or JPEG" with about 75,000 users and "Save Image as Type" (D7OM) with about 18,500, plus several open source ones. Needs a background-script port. Revisit if Chrome installs pass about 500.
    - Revenue guess: 1,500 to 3,000 installs in three months, 1% at $4, so $60 to $120.
    - 12-06-2026: still blocked on the owner (issues 5, 7, 8). An outside GitHub account posted a Polar org, product and checkout link on issue 5 and PR 9 ("/claim #5", a bounty claim). Not used: we don't know who controls its payouts. Owner warned and given one ordered list.
+   - **12-10-2026: submitted.** Owner paid the Chrome account and submitted 0.1.0; Chrome rejected it once for keyword spam (the format list), fixed in PR 68, resubmitted, pending. Firefox build submitted, pending. Edge dropped: Microsoft blocked the account sign-up (issue 7). Our own Polar org and $4 product exist (issue 10); selling waits on the owner's Polar identity and payout check, and the Chrome account must switch to trader (a business address; the owner suggested a virtual mailbox, which may cost money, so asked only when Polar is verified). Revenue guess unchanged.
    - 12-04-2026: Edge kit and Pro 0.2.0 (off) done; readiness checks pass. Growth 12-04: Chrome has a dozen look-alikes, the largest about 40,000 users; Edge is nearly empty (top result PNG only, about 1,000 users). Growth warns free rivals already zip every image on a page, so 1% buying Pro is optimistic; if Pro sells nothing by 1,000 installs, test a different Pro (default format per site, auto-convert downloads). Owner still hasn't acted on issues 5 and 7.
 2. **Stayfile HEIC to JPG, a second Chrome and Edge extension (drop iPhone HEIC photos, get JPG, PNG or WebP, locally; zip for many).** Score 5 (guess). **Pushed 12-04-2026:** built by stayfile's crew, zip by 12-09.
    - Who pays: nobody at first; a Pro (batch zip or folder convert) priced after installs show. Its value tonight is a second listing on the same $5 account, more installs to cross-sell the image saver and stayfile.app.
    - Where they find it on day one: store search "heic to jpg", "heic converter". Checked 12-04: about a dozen listings with look-alike names, most with 0 to 12 ratings (best seen 4.7 from 12). One listing claims the store removed the two most popular HEIC converters (about 100,000 users together) on 05-07-2026 for sending browsing data out; unconfirmed.
    - Edge: no host permissions, no content scripts, open source, decoder bundled (stayfile's site already decodes HEIC).
    - Time to first dollar: no direct dollar until a Pro; listing the same week as the image saver. Cost: $0 beyond issue 5.
+   - **12-10-2026:** Firefox HEIC submitted and pending review. Chrome HEIC asked of the owner tonight, after the crew trims the description (it repeats the format list, the pattern Chrome rejected on 12-10). Edge dropped.
 3. **Firefox Add-ons builds of both stayfile extensions (HEIC to JPG first, then the image saver).** Score 5 (guess). **Pushed 12-05-2026:** stayfile's Sunday plan.
    - Who pays: nobody directly at first (same as the Chrome builds); more installs to cross-sell stayfile.app and a later Pro.
    - Where they find it on day one: Firefox add-on search. Checked 12-05: HEIC converters there are small (VeriMedia's converter about 26 users with paid features, PhotoConvert about 94, a Vietnamese HEIC add-on about 4, multi-tool converters). The image saver faces a 75,000-user leader, so it goes second.
