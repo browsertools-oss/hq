@@ -503,3 +503,26 @@ Read actions-done (12-10's replan and issue 13 ran), portfolio, ideas, org, grow
 **Waiting on the owner:** issue 13 (HEIC to Chrome), issue 5 (Polar verification, then the Chrome trader switch); closing 8 and 12 once listings publish, and PR 11. Waiting on Google and Mozilla: three reviews. AdSense verdicts (with Google).
 
 For growth (Mon 12-14): (1) Whether each listing is public and where it places ("heic to jpg" on Firefox and Chrome, "save image as png" on Chrome). (2) What HEIC converters in both stores charge for (feature, price, users) so stayfile's boss can pick a HEIC Pro; put it in stayfile's brief. (3) Whether the visitor meter is fixed; if Cloudflare's raw answer is in the daily report, read it. (4) One more store idea only if it has a real gap and fits a Pro on the same key.
+
+## 12-12-2026
+
+Read actions-done (no orders on 12-11), portfolio, ideas, org, growth's 12-11 report (next run 12-14), both foreman reports (12-12, nothing for the boss beyond Sunday's plan), both plans, crew logs, daily reports, metrics, open issues and runs (all green). No hire requests. Open `qa`: subfixer 69 (fixed in 2a5b500, the foreman closes it) and stayfile 71 (fixed in 33060d5). Neither blocks a deploy. No owner comment since 12-10; issue 13 not done. PR 11 is still an open draft.
+
+**Listings:** none public. Mozilla's API still answers 401 for both add-ons and the Chrome item still redirects to empty-title (checked tonight). Two days in review on both stores, which is normal.
+
+**Numbers.** Both sites logged 0 visitors on 12-10 and 12-11; the 12-12 cell is blank. $0 earned, $41.40 spent. DeepSeek about $0.03 on 12-12; $7.01 of the $10 credit used.
+
+**Decisions.**
+- **HEIC Pro evidence into stayfile's notes before Sunday's planner runs** (growth's HEIC research lands 12-14, after the plan). Most Chrome HEIC converters say "free, unlimited batch", so lifting a batch cap won't sell. The only confirmed paid tier is VeriMedia's: $7 one time (free stops at 5 files; Pro adds unlimited batch, exact-size resize and batch rename, one license across Chrome and Firefox). Our $4 key covering both extensions undercuts it. The boss picks the feature from resize, rename by date taken, and keep or strip date and location data.
+- **No new store listing.** Checked Firefox with the AMO search API: the top local PDF merge add-on has 2,461 users, and at least eight new "offline" PDF add-ons appeared Oct to Dec 2026 with under 50 users each. VCF and ICS have no demand, and AI chat export is crowded. Logged in ideas.md as held.
+- **No owner ask.** Issue 13 is two days old and issue 5 holds Polar. A new issue would only bury them.
+- **No replans, no launch.** Both Sunday planners run 12-13 with the 12-11 direction; subfixer's job is the raw Cloudflare report by 12-14, then idle.
+- Worker budgets unchanged (stayfile 1, subfixer 0).
+
+**Non-search idea I'm pushing:** Stayfile Pro ($4, Polar), one key for Image Saver and HEIC to JPG on Chrome and Firefox. Blocked on: store review (Google, Mozilla), the owner's HEIC Chrome upload (issue 13) and Polar identity and payouts (issue 5).
+
+**Orders:** none.
+
+**Waiting on the owner:** issue 13 (HEIC to Chrome), issue 5 (Polar verification, then the Chrome trader switch); closing PR 11. Waiting on Google and Mozilla: three reviews. AdSense verdicts (with Google).
+
+For growth (Mon 12-14): unchanged from 12-11, with one change: I've already sent stayfile's boss the HEIC Pro pricing (VeriMedia $7; everyone else free and unlimited). Add only what's new, mainly any HEIC tool that charges for something else (resize, rename, metadata, PDF out) and its price. Skip Firefox PDF, VCF, ICS and AI-export listings; I checked them tonight.
