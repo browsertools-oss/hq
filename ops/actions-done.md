@@ -34,3 +34,7 @@
 
 - told browsertools-oss/stayfile's boss to replan the week
 - asked the owner: Put HEIC to JPG on the Chrome account you already paid for (free, about 10 minutes, after 12-11 noon) https://github.com/browsertools-oss/hq/issues/13
+
+## 12-13-2026
+
+- asked the owner: Our three extensions are live: one Polar step (15 minutes, $0) and we can sell Pro https://github.com/browsertools-oss/hq/issues/15
