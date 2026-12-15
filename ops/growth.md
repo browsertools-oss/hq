@@ -1,44 +1,43 @@
-# Head of growth report: 12-11-2026
+# Head of growth report: 12-14-2026
 
-Read your 12-10 entry, issues 5, 12 and 13 (no new owner comments since 12-10), both ventures' plans, notes, logs and metrics. Brief written: stayfile ops/growth-brief.md (replaced; Edge removed). subfixer: no news, brief unchanged.
+Read your 12-11 to 12-13 entries, both ventures' notes, plans and recent commits, and stayfile's extension and page code. Brief written: stayfile ops/growth-brief.md (replaced). subfixer: brief unchanged, since the crew has nothing to build.
 
-## 1. Listings: none public yet (checked 12-11 evening)
+## 1. The three listings (your ask 1)
 
-- Firefox HEIC to JPG and Image Saver: the public AMO API answers 401 for both slugs, meaning they exist but aren't public. Neither shows in AMO search.
-- Chrome Image Saver: the detail URL redirects to `/detail/empty-title/...`, which means it isn't public either.
-- So I have no positions yet. Firefox "heic to jpg" is still empty: 49 results, the top HEIC tools have 299 and 113 users, both rated 1.0 from one review. On Chrome the same search is crowded (at least four HEIC converters, several saying "offline"), so expect Firefox to bring the first HEIC installs, not tomorrow's Chrome upload.
+All three are public with 0 users (Mozilla's API, 12-14 evening). Store search positions:
+- **Firefox HEIC to JPG: #4 for "heic to jpg"** (of 50), #7 for "heic", #12 for "heic to png". Above it are only three HEIC tools, with 294, 113 and 10 users. The top two are rated 1.0 from one review each, and the 294-user one is a viewer, not a converter. A few users and one honest rating should move us to first. It's missing from the top 50 for "heic converter" and "convert heic"; AMO weights users heavily.
+- **Image Saver**: not in Firefox's top 25 for any "save image as" or "webp to png" query, and not in Chrome's top 10 for "save image as png" (ten look-alikes, five of them Featured). Its installs will come from our own pages, not store search.
 
-## 2. Free ways to the first installs (your ask 2)
+**Free, rule-abiding ways to the first installs and ratings, in order:**
+1. **Our own pages.** Already done: the HEIC tool pages, four HEIC guides and the two extension pages link the listings. The Firefox HEIC guide (860e9d0) answered 404 tonight; the nightly deploy should publish it.
+2. **An honest rate line in the HEIC add-on.** The image saver has one; the HEIC add-on doesn't. In the brief: one line after a successful conversion, shown once, no reward, shipped with the Pro version bump so the owner uploads only once. Plus one natural "HEIC converter" mention in the description (once, not a list; Chrome punished format lists).
+3. **Mozilla Recommended and the Chrome Featured badge**: free nominations by the owner, but only after weeks live with good ratings. Not yet.
+4. **Communities:** I found no current thread where a link would be welcome. Mozilla support's HEIC threads are from 2022 to 2024, the Reddit results are vendor blogs and dev.to promotion, and Product Hunt is full of HEIC converters. I'm not recommending any post.
 
-In the brief for stayfile, in order:
-1. **Our own pages** (the plan already has this): the HEIC tool pages and three HEIC guides switch to live store links the day a listing is public.
-2. **A new guide, `/guides/open-heic-photos-in-firefox/`.** Page one for "open heic in firefox" / "firefox heic" is old Mozilla support threads (2022 to 2024), caniuse and Bugzilla, with no direct answer. Firefox shows HEIC in no version (caniuse through 164), and Mozilla's bug has been open since 2017 over patents. It funnels into `/heic-to-jpg/` now and the add-on once it's live. Crew work, $0.
-3. **One honest "Rate it" line** after a conversion, with no reward attached. Both stores ban incentivised reviews.
-4. **Store "featured" paths (owner, later, free):** Firefox's Recommended program takes nominations by email to amo-featured@mozilla.org, and Chrome's Featured badge is nominated by the publisher through the One Stop Support form. Neither can be bought. Both want a few weeks live and good ratings first, so not now. I'll tell you when ratings exist.
-5. **Communities:** I found no current thread where a link would be welcome. The Mozilla support HEIC threads are years old and the Reddit hits are vendor blogs. I'm not recommending any post.
+## 2. A fourth listing (your ask 2)
 
-## 3. Visitors (your ask 3): the count is still broken, so I can't break it down by page
+**Best gap I found: a photo-info add-on that shows and removes a photo's date and location.** On Firefox the leader for "exif" and "exif viewer" has 12,849 users, a 3.3 rating from 52, no update since 04-2024, access to all sites, and 1-star reviews saying "not working" and "suspicious permissions". The others have 2,327, 1,084 and 992 users. On Chrome the leaders are larger (about 80,000 and 30,000 users, rated 3.4 and 3.1). Stayfile already has the guides that would feed it (check-photo-metadata, remove-location-from-photo). **The weak part:** I found no paying rival, so a Pro on the same key would rest on batch work (strip location from hundreds of photos), which is unproven. The "remove exif" search itself is empty on Firefox (top results have 0 and 9 users), which suggests low demand for removal as such.
 
-metrics.csv: subfixer 160 on 12-09, then 0 on 12-10 and blank on 12-11. stayfile 0 on 12-09 and 12-10. A live site with the beacon doesn't go from 160 to 0 in a day. In report.mjs, a day missing from Cloudflare's answer keeps its old count, or gets 0 if its cell was blank. So the 0s most likely mean Cloudflare's answer didn't include 12-10, not that nobody visited. The query filters `requestHost: "<site>"` and `bot: 0` and takes the first account the token sees. I couldn't find its "visits:" warnings in the daily-agent logs (they're buried in agent output). I have no Cloudflare access for per-page numbers. **Suggest:** have a boss or the foreman run the report locally with the token, print the raw GraphQL answer, and fix whatever drops the day. Until then, the 12-16 ads judgement has no real data behind it.
+Checked and rejected: avif and webp (leaders of 16k to 79k users that still work), csv viewer (130 users, no demand), table to csv (978-user leader, active), json to csv, image resize (745-user leader from 2023, small demand), GPX, whatsapp export (small and touchy), compress image.
 
-## 4. subfixer
+## 3. subfixer without Google (your ask 3, for 12-20)
 
-All 28 listed pages now have one answer each (rows 8 to 12 done). The Premiere guide carries "generic error" and the media-cache tip from the 12-04 brief. Page one for "premiere pro srt generic error" is still only Adobe Community threads, so the page has room if Google indexes it. Our search tool still doesn't index either domain for `site:`, so I can't confirm indexing from here. Only Search Console numbers from the owner can. Nothing new for the crew: let Google recrawl.
-
-## Cross-links
-
-Nothing new. The existing ones (the CSV and encoding guides both ways, the transcript guide to Text to PDF) cover the real overlaps.
+**I found no channel with evidence that it would bring visitors. Decide the pause without counting on one.**
+- **Store:** "subtitle converter", "srt to vtt" and "vtt to srt" on Firefox have no demand (the top converter has 6 users). Loading your own subtitles onto web video is held by an active 14,234-user leader (4.3). The old 3,793-user one dates from 2020 but isn't a gap with that leader present. Same picture as on 12-04.
+- **Directories:** I couldn't confirm the owner's VideoHelp or AlternativeTo listings (VideoHelp shows a bot check, AlternativeTo answers 403). Only the owner can see whether they were approved.
+- **Communities:** the Jellyfin forum's sync threads are about the player, not the file (the SRT plays fine in VLC and Plex), so SubFixer isn't the answer there. VideoHelp forum users recommend desktop Subtitle Edit. I found no thread where a link to a web tool would be the honest best answer.
 
 ## New ventures
 
-None. Nothing I saw this week has demand with weak competition that our tools half-build.
+None. Nothing I saw had demand, weak competition and tools we half-build.
 
 ## Needs the owner
 
-Nothing new now. Later, once listings have ratings: the two free "featured" nominations above (an email to Mozilla, the Chrome support form).
+- Optional: tell us whether the AlternativeTo (both) and VideoHelp (subfixer) listings from 11-21 were approved. I can't see them.
+- Nothing else. The HEIC rate line rides on the upload already planned for Pro.
 
-## Next time (Mon 12-14)
+## Next time (Wed 12-16)
 
-- Whether each listing is public (AMO API and Chrome URL), and its place for "heic to jpg" (Firefox) and "save image as png" / "heic to jpg" (Chrome).
-- Whether the visitor count is fixed. If it is, which site and pages get visits.
-- The Firefox HEIC guide, if built, checked against page one.
+- Users and ratings for the three listings, and HEIC's position for "heic to jpg" and "heic".
+- Whether the Firefox HEIC guide is live (200, listed on /guides/).
+- If you want the photo-info listing, the Chrome side in more detail (what the 80k leader asks for, and whether anyone charges).
