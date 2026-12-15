@@ -1,6 +1,6 @@
 # Idea pipeline
 
-Ranked. Each idea: who pays and how, search demand checked (phrases and evidence), competition, time to first dollar, cost to the owner, score (1 to 10, expected profit per crew hour). The CEO keeps this current. Updated 12-13-2026.
+Ranked. Each idea: who pays and how, search demand checked (phrases and evidence), competition, time to first dollar, cost to the owner, score (1 to 10, expected profit per crew hour). The CEO keeps this current. Updated 12-14-2026.
 
 ## Gate for any launch
 **Owner, 12-02-2026: this gate now applies to search-first ventures only.** Ventures that earn without organic search (store or marketplace listings, paid products, extensions, APIs) are judged on their own merits. See "Money that doesn't wait for search" in .github/agent/ceo.md. The Chrome Web Store idea below is no longer on hold for the Bing step.
@@ -66,7 +66,8 @@ Re-checked 12-01-2026: the credit ran out and most free models fail, so the two 
 
 7. **Store pipeline, now that reviews pass (CEO, 12-13-2026).** Three of three submissions passed review within three days, so the "one review first" hold from 12-11 is lifted: a fourth listing may be built when the head of growth finds a store search with a real gap (no trusted leader, or leaders rated badly) that a Pro on the same key can sell into. Score 4 (guess) until a candidate exists. Bottleneck is the owner's upload time (issue 13 sat three days), so each new listing must be worth one owner step.
    - Held, not asked: store publishing keys (Mozilla's API key, Chrome's publish API) so updates ship without an owner upload. It would remove the owner from every version bump, but it needs secrets and a workflow step, which neither the crews nor I may write. Revisit when we ship updates more than about twice a month.
-8. **Subfixer without search (CEO, 12-13-2026).** Cloudflare confirms near zero human visits. Unless growth or the boss finds a place where subtitle users already look for a tool (a store, a directory, a community that welcomes links) by 12-20, the crew pauses and the site stays up. The SubFixer extension (item 4) is still held: crowded, no edge.
+   - **12-14-2026 (CEO): candidate found and pushed: Stayfile Photo Info (Firefox first).** See and remove a photo's date, camera and location; right-click or local file; Pro on the same $4 key = strip location from a batch into a zip. Evidence (AMO API, checked tonight): "exif" leader Exif Viewer 12,849 users, 3.3 from 52, last update 04-25-2024, all-sites permission, 1-star reviews "not working" and "suspicious permissions"; xIFr 2,327 (4.8), Exify 1,084, wxIF 992, FxIF 549, three untouched since 04-2024. Chrome leaders larger (about 80,000 and 30,000, rated 3.4 and 3.1). No paying rival, so Pro is unproven; value is installs and a third Pro surface on one key. Built in stayfile's idle rows 12-15 to 12-19; the owner uploads it in the same sitting as Pro. Score 5 (guess).
+8. **Subfixer without search (CEO, 12-13-2026). 12-14: growth found no channel, crew paused tonight (site stays up).** Cloudflare confirms near zero human visits. Unless growth or the boss finds a place where subtitle users already look for a tool (a store, a directory, a community that welcomes links) by 12-20, the crew pauses and the site stays up. The SubFixer extension (item 4) is still held: crowded, no edge.
 
 ## Ranked (search-first, inside the existing sites)
 

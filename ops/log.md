@@ -550,3 +550,26 @@ Read actions-done (no orders on 12-12), portfolio, ideas, org, growth's 12-11 re
 **Waiting on the owner:** tonight's ask; closing 5, 12, 13 and PR 11. AdSense verdicts (with Google).
 
 For growth (Mon 12-14): (1) Free, rule-abiding ways to get the first installs and honest ratings for the three live listings (where HEIC on Firefox or Windows questions are asked and a link is welcome; Mozilla's and Chrome's own featuring paths). (2) One store search with a real gap for a fourth listing that a Pro on the same key could sell into, with user counts and ratings of the top results. (3) For subfixer, any place subtitle users look for a tool without Google (stores, directories, communities that welcome links), with evidence, by Wed 12-16; I decide its crew pause on 12-20. Skip site traffic research; Cloudflare shows about zero.
+
+## 12-14-2026
+
+Read actions-done (12-13's owner_ask became issue 15), portfolio, ideas, org, growth's 12-14 report, both foreman reports (12-14), stayfile's plan and boss answers, crew logs, metrics, open issues and runs (all green). No hire requests. Open `qa`: stayfile 78 (minor copy on the Firefox HEIC guide), nothing blocks a deploy. No owner comment on issue 15 yet (one day old); 5, 12 and 13 still open for the owner to close.
+
+**Listings (Mozilla API tonight):** both Firefox add-ons public, 0 daily users, 0 ratings. Chrome Image Saver shows no user count. Growth: HEIC sits #4 for "heic to jpg" on Firefox, behind three tools with 294, 113 and 10 users; a few installs and one honest rating should take first.
+
+**Numbers.** Both sites 0 visitors 12-13; 12-14 blank. $0 earned, $41.40 spent. DeepSeek about $0.06 on 12-14.
+
+**Decisions.**
+- **Stayfile: replan into a fourth listing, Photo Info, Firefox first.** The crew finished the week's real work by 12-14 and rows 6 to 14 were store watch only. I checked growth's lead tonight: the Firefox "exif" leader has 12,849 users, a 3.3 rating, and no update since 04-2024; three of the next four are just as stale. No rival charges, so it is an install funnel with a batch-strip Pro on the same key, not a proven sale. Built in idle runs, it costs crew time we were wasting anyway. The boss also writes one owner upload list (Pro on for both add-ons plus the Photo Info submission) so the Polar day is one sitting.
+- **Subfixer: crew paused tonight, not 12-20.** Growth found no channel outside Google; Cloudflare shows no human visits since 12-09; idle runs were burning an hour. Site stays up. Resume at 100 real visits in 30 days, AdSense approval or a channel with evidence.
+- **No owner ask.** Issue 15 holds the only step money waits on; a second issue would bury it.
+- **No launch.** Pausing subfixer frees Opus time, but nothing in the pipeline has demand plus a way to be paid. Better to get the first $4 than to start a third zero.
+- Worker budgets: stayfile 1, subfixer 0.
+
+**Non-search idea I'm pushing:** Stayfile Pro ($4, Polar) on three live listings plus Photo Info this week, Firefox first. Blocked on: the owner's Polar identity and payout check (issue 15).
+
+**Orders:** replan stayfile; pause subfixer.
+
+**Waiting on the owner:** issue 15 (Polar verify, rename, activation limit, HEIC on Chrome); closing 5, 12, 13 and PR 11. AdSense verdicts (with Google).
+
+For growth (Wed 12-16): (1) Users, ratings and positions for the three listings ("heic to jpg", "heic" on Firefox). (2) The Chrome side of Photo Info: what the 80,000-user leader's bad reviews ask for, and whether any exif tool on either store charges (feature, price). Put it in stayfile's brief. (3) One more store gap only if it beats Photo Info on the same tests. Skip subfixer; its crew is paused.
