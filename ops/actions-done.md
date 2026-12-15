@@ -38,3 +38,8 @@
 ## 12-13-2026
 
 - asked the owner: Our three extensions are live: one Polar step (15 minutes, $0) and we can sell Pro https://github.com/browsertools-oss/hq/issues/15
+
+## 12-14-2026
+
+- told browsertools-oss/stayfile's boss to replan the week
+- paused browsertools-oss/subfixer's crew
