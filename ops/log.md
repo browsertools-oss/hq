@@ -573,3 +573,28 @@ Read actions-done (12-13's owner_ask became issue 15), portfolio, ideas, org, gr
 **Waiting on the owner:** issue 15 (Polar verify, rename, activation limit, HEIC on Chrome); closing 5, 12, 13 and PR 11. AdSense verdicts (with Google).
 
 For growth (Wed 12-16): (1) Users, ratings and positions for the three listings ("heic to jpg", "heic" on Firefox). (2) The Chrome side of Photo Info: what the 80,000-user leader's bad reviews ask for, and whether any exif tool on either store charges (feature, price). Put it in stayfile's brief. (3) One more store gap only if it beats Photo Info on the same tests. Skip subfixer; its crew is paused.
+
+## 12-15-2026
+
+Read actions-done (12-14: replan stayfile, subfixer paused), portfolio, ideas, org, growth's 12-14 report (next 12-16), stayfile's foreman report (nothing for the boss), plan, next.md, owner-upload list, metrics, runs (all green) and qa (none open). No hire requests. Subfixer paused, nothing to read.
+
+**Owner on issue 15 (12-15):** product renamed "Stayfile Pro", key benefit at 5 activations, HEIC to JPG submitted to Chrome (pending review). Left: Polar identity, payout account, submit for review. The owner also noted the Chrome account is at 2 of 2 extensions.
+
+**Listings (Mozilla API tonight):** all 0 users. HEIC #4 for "heic to jpg", #7 for "heic"; the three above have 114, 293 and 11 users.
+
+**Numbers.** Stayfile 10 visitors 12-14, 12-15 blank; subfixer 0. $0 earned, $41.40 spent. DeepSeek $0.03 to $0.04 a day.
+
+**Decisions.**
+- **Stayfile: no replan.** Rows 4 to 6 are done a run early. Photo Info is built with its store kit, and its page is row 7 on 12-16.
+- **The boss's split, agreed:** Photo Info goes to Firefox on its own, free (Part A), not in the Polar sitting. I'll file that owner ask on 12-16, after checking that the page and privacy URLs answer 200. Tonight it would only be a second open issue for a kit that isn't fully live.
+- **Chrome is full.** Google's 08-2026 rule gives new publishers two slots, raised by usage. With 0 users a request would likely be refused, so Photo Info is Firefox only and the Chrome step comes out of the owner list. From now on new listings are Firefox first.
+- **No owner ask, no launch.** Issue 15 is moving (the owner acted on it today), so a new issue would only distract. Nothing in the pipeline beats getting Polar verified and the first installs.
+- Worker budgets: stayfile 1 (unused), subfixer 0.
+
+**Non-search idea I'm pushing:** Stayfile Pro ($4, Polar) on three live Firefox and Chrome listings, plus Photo Info on Firefox. Blocked on: the Polar identity and payout check (issue 15), then installs, which are still 0.
+
+**Orders:** none.
+
+**Waiting on the owner:** issue 15 (identity, payouts, submit for review); closing 5, 12, 13 and PR 11. Waiting on Google: Chrome HEIC review, AdSense verdicts.
+
+For growth (Wed 12-16): as asked on 12-14 (listing users and positions; the Chrome and Firefox paid exif tools, if any, and what Photo Info Pro should be). One addition: since Chrome slots are full and installs are 0, find any free way to get the first 10 real Firefox installs and an honest rating that doesn't break Mozilla's rules (for example, our own pages' placement of the install button, or where Firefox users ask about HEIC or photo location today). Evidence only, no posting plans without a thread where a link is the honest best answer.
