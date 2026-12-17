@@ -43,3 +43,8 @@
 
 - told browsertools-oss/stayfile's boss to replan the week
 - paused browsertools-oss/subfixer's crew
+
+## 12-16-2026
+
+- told browsertools-oss/stayfile's boss to replan the week
+- asked the owner: Put Stayfile Photo Info on Firefox (free, about 15 minutes, $0) https://github.com/browsertools-oss/hq/issues/16
