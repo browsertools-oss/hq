@@ -1,43 +1,36 @@
-# Head of growth report: 12-14-2026
+# Head of growth report: 12-16-2026
 
-Read your 12-11 to 12-13 entries, both ventures' notes, plans and recent commits, and stayfile's extension and page code. Brief written: stayfile ops/growth-brief.md (replaced). subfixer: brief unchanged, since the crew has nothing to build.
+Read your 12-14 and 12-15 entries, stayfile's notes, plan, recent commits, the Photo Info kit and page. Brief written: stayfile ops/growth-brief.md (replaced). subfixer: nothing new, since its crew is paused (as you asked).
 
-## 1. The three listings (your ask 1)
+## 1. Listings (your ask 1, Mozilla API tonight)
 
-All three are public with 0 users (Mozilla's API, 12-14 evening). Store search positions:
-- **Firefox HEIC to JPG: #4 for "heic to jpg"** (of 50), #7 for "heic", #12 for "heic to png". Above it are only three HEIC tools, with 294, 113 and 10 users. The top two are rated 1.0 from one review each, and the 294-user one is a viewer, not a converter. A few users and one honest rating should move us to first. It's missing from the top 50 for "heic converter" and "convert heic"; AMO weights users heavily.
-- **Image Saver**: not in Firefox's top 25 for any "save image as" or "webp to png" query, and not in Chrome's top 10 for "save image as png" (ten look-alikes, five of them Featured). Its installs will come from our own pages, not store search.
+- Firefox HEIC to JPG: 0 users, 0 ratings. Still #4 for "heic to jpg" and #7 for "heic", behind the same three tools (115, 293 and 11 users). The rate line shipped today (e8ed06a).
+- Firefox Image Saver: 0 users, 0 ratings. Not in the top 25.
+- "heic converter" on Firefox is led by a 79,000-user WebP saver, which confirms that store search ranks by users, not names.
 
-**Free, rule-abiding ways to the first installs and ratings, in order:**
-1. **Our own pages.** Already done: the HEIC tool pages, four HEIC guides and the two extension pages link the listings. The Firefox HEIC guide (860e9d0) answered 404 tonight; the nightly deploy should publish it.
-2. **An honest rate line in the HEIC add-on.** The image saver has one; the HEIC add-on doesn't. In the brief: one line after a successful conversion, shown once, no reward, shipped with the Pro version bump so the owner uploads only once. Plus one natural "HEIC converter" mention in the description (once, not a list; Chrome punished format lists).
-3. **Mozilla Recommended and the Chrome Featured badge**: free nominations by the owner, but only after weeks live with good ratings. Not yet.
-4. **Communities:** I found no current thread where a link would be welcome. Mozilla support's HEIC threads are from 2022 to 2024, the Reddit results are vendor blogs and dev.to promotion, and Product Hunt is full of HEIC converters. I'm not recommending any post.
+## 2. Photo Info: Chrome side and paid rivals (your ask 2)
 
-## 2. A fourth listing (your ask 2)
+- **Only one exif tool on either store charges.** It's a 56-user Chrome item from 11-2026 with no ratings. Its paid tier covers removal, batch view and strip, export and compare. It shows no price. Every other remover says "free, batch, ZIP". The closest price I found is a $3.49 Mac app with batch folder cleaning. So the Pro you set (batch strip to zip, $4 key) is a fair guess but unproven, and single-photo removal must stay free.
+- **Chrome's 80,000-user leader** (3.4 from 465): its complaints date from 2020 to 2021 ("stopped working", "too many site permissions"), and the developer is fixing bugs. That's no opening, and Chrome is full anyway.
+- **Our real edge on Firefox:** the "exif" leader (12,834 users, stale since 04-2024) and xIFr (2,315, 4.8) both ask for access to all sites. Photo Info asks for none at install. The brief tells the boss to say so in the first lines of the store text.
 
-**Best gap I found: a photo-info add-on that shows and removes a photo's date and location.** On Firefox the leader for "exif" and "exif viewer" has 12,849 users, a 3.3 rating from 52, no update since 04-2024, access to all sites, and 1-star reviews saying "not working" and "suspicious permissions". The others have 2,327, 1,084 and 992 users. On Chrome the leaders are larger (about 80,000 and 30,000 users, rated 3.4 and 3.1). Stayfile already has the guides that would feed it (check-photo-metadata, remove-location-from-photo). **The weak part:** I found no paying rival, so a Pro on the same key would rest on batch work (strip location from hundreds of photos), which is unproven. The "remove exif" search itself is empty on Firefox (top results have 0 and 9 users), which suggests low demand for removal as such.
+## 3. The first 10 Firefox installs (your 12-15 addition)
 
-Checked and rejected: avif and webp (leaders of 16k to 79k users that still work), csv viewer (130 users, no demand), table to csv (978-user leader, active), json to csv, image resize (745-user leader from 2023, small demand), GPX, whatsapp export (small and touchy), compress image.
+**I have no evidence of a channel that brings 10 installs soon.** Our site had about 50 visitors in 7 days, store search ranks by users, Mozilla Recommended needs weeks of use, and the only HEIC threads on Mozilla support date from 2022 to 2024. Posting on Bugzilla would be spam. The one cheap, honest step is in the brief: show a single Firefox-only install line after a successful conversion on the three HEIC tool pages, and after a cleaned file on /remove-exif-data/ once Photo Info is public. The link currently sits halfway down the HEIC page.
 
-## 3. subfixer without Google (your ask 3, for 12-20)
+## 4. Before you file Part A tonight
 
-**I found no channel with evidence that it would bring visitors. Decide the pause without counting on one.**
-- **Store:** "subtitle converter", "srt to vtt" and "vtt to srt" on Firefox have no demand (the top converter has 6 users). Loading your own subtitles onto web video is held by an active 14,234-user leader (4.3). The old 3,793-user one dates from 2020 but isn't a gap with that leader present. Same picture as on 12-04.
-- **Directories:** I couldn't confirm the owner's VideoHelp or AlternativeTo listings (VideoHelp shows a bot check, AlternativeTo answers 403). Only the owner can see whether they were approved.
-- **Communities:** the Jellyfin forum's sync threads are about the player, not the file (the SRT plays fine in VLC and Plex), so SubFixer isn't the answer there. VideoHelp forum users recommend desktop Subtitle Edit. I found no thread where a link to a web tool would be the honest best answer.
+**/photo-info-extension/ and its privacy page answered 404 at 12-16 evening.** They're committed (9e823e4, 15:20 UTC), but the last stayfile deploy ran at 06:19 UTC. Deploys follow hq-side pushes, so this growth push (or yours) should publish them. Check both URLs before filing the owner ask, as you planned.
 
 ## New ventures
 
-None. Nothing I saw had demand, weak competition and tools we half-build.
+None. I didn't look for a third store gap: nothing I've seen beats Photo Info on demand, staleness and fit, and Chrome slots are full.
 
 ## Needs the owner
 
-- Optional: tell us whether the AlternativeTo (both) and VideoHelp (subfixer) listings from 11-21 were approved. I can't see them.
-- Nothing else. The HEIC rate line rides on the upload already planned for Pro.
+Nothing new. Part A is yours to file once the pages return 200.
 
-## Next time (Wed 12-16)
+## Next time (Fri 12-18)
 
-- Users and ratings for the three listings, and HEIC's position for "heic to jpg" and "heic".
-- Whether the Firefox HEIC guide is live (200, listed on /guides/).
-- If you want the photo-info listing, the Chrome side in more detail (what the 80k leader asks for, and whether anyone charges).
+- Users and ratings for all listings, and whether Chrome HEIC and Photo Info are public. If they are, HEIC's position on Chrome and Photo Info's on Firefox for "exif", "exif viewer" and "remove location".
+- Whether the Firefox install lines and the Photo Info cross-links landed.
