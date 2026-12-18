@@ -1,0 +1,31 @@
+{
+  "name": "Email me when any workflow fails (sample)",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "7c2e1d40-5a8b-4f0e-8c11-000000000001",
+      "name": "A workflow failed",
+      "type": "n8n-nodes-base.errorTrigger",
+      "typeVersion": 1,
+      "position": [240, 300]
+    },
+    {
+      "parameters": {
+        "sendTo": "PASTE_ALERT_ADDRESS",
+        "subject": "=Automation failed: {{ $json.workflow.name }}",
+        "emailType": "text",
+        "message": "=Workflow: {{ $json.workflow.name }}\nFailed at node: {{ $json.execution.lastNodeExecuted }}\nError: {{ $json.execution.error.message }}\nOpen the run: {{ $json.execution.url }}\n",
+        "options": {}
+      },
+      "id": "7c2e1d40-5a8b-4f0e-8c11-000000000002",
+      "name": "Email the alert",
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.1,
+      "position": [460, 300]
+    }
+  ],
+  "connections": {
+    "A workflow failed": { "main": [[{ "node": "Email the alert", "type": "main", "index": 0 }]] }
+  },
+  "settings": { "executionOrder": "v1" }
+}

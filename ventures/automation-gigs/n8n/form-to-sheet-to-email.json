@@ -1,0 +1,98 @@
+{
+  "name": "Form to sheet to email (sample)",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "form-intake",
+        "responseMode": "onReceived",
+        "options": {}
+      },
+      "id": "3b1f6a52-1c1e-4b7a-9a10-000000000001",
+      "name": "Form submitted",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [240, 300],
+      "webhookId": "3b1f6a52-1c1e-4b7a-9a10-0000000000aa"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            { "id": "a1", "name": "name", "value": "={{ ($json.body.name || '').trim() }}", "type": "string" },
+            { "id": "a2", "name": "email", "value": "={{ ($json.body.email || '').trim().toLowerCase() }}", "type": "string" },
+            { "id": "a3", "name": "message", "value": "={{ $json.body.message || '' }}", "type": "string" },
+            { "id": "a4", "name": "received", "value": "={{ $now.toISO() }}", "type": "string" }
+          ]
+        },
+        "options": {}
+      },
+      "id": "3b1f6a52-1c1e-4b7a-9a10-000000000002",
+      "name": "Clean fields",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [460, 300]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": { "caseSensitive": true, "leftValue": "", "typeValidation": "loose" },
+          "conditions": [
+            {
+              "id": "c1",
+              "leftValue": "={{ $json.email }}",
+              "rightValue": "@",
+              "operator": { "type": "string", "operation": "contains" }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "3b1f6a52-1c1e-4b7a-9a10-000000000003",
+      "name": "Has an email?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [680, 300]
+    },
+    {
+      "parameters": {
+        "operation": "append",
+        "documentId": { "__rl": true, "mode": "url", "value": "PASTE_SHEET_URL" },
+        "sheetName": { "__rl": true, "mode": "name", "value": "Leads" },
+        "columns": {
+          "mappingMode": "autoMapInputData",
+          "value": {},
+          "matchingColumns": []
+        },
+        "options": {}
+      },
+      "id": "3b1f6a52-1c1e-4b7a-9a10-000000000004",
+      "name": "Add row to sheet",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.5,
+      "position": [900, 200]
+    },
+    {
+      "parameters": {
+        "sendTo": "={{ $('Clean fields').item.json.email }}",
+        "subject": "We got your message",
+        "emailType": "text",
+        "message": "=Hi {{ $('Clean fields').item.json.name || 'there' }},\n\nThanks for getting in touch. We read every message and will reply within one business day.\n",
+        "options": {}
+      },
+      "id": "3b1f6a52-1c1e-4b7a-9a10-000000000005",
+      "name": "Send reply",
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.1,
+      "position": [1120, 200]
+    }
+  ],
+  "connections": {
+    "Form submitted": { "main": [[{ "node": "Clean fields", "type": "main", "index": 0 }]] },
+    "Clean fields": { "main": [[{ "node": "Has an email?", "type": "main", "index": 0 }]] },
+    "Has an email?": { "main": [[{ "node": "Add row to sheet", "type": "main", "index": 0 }], []] },
+    "Add row to sheet": { "main": [[{ "node": "Send reply", "type": "main", "index": 0 }]] }
+  },
+  "settings": { "executionOrder": "v1" }
+}

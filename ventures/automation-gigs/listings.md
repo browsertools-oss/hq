@@ -50,6 +50,12 @@ Title: IT and automation for small businesses: n8n, Zapier, Google Workspace
 
 > I set up the IT and automation small businesses don't have time for: moving automations to n8n to cut costs, connecting the apps you already use, and making sure your email gets delivered. Fixed prices, plain English, and everything is documented when I hand it over.
 
+## Gig images (added by the CEO 12-17-2026)
+
+Fiverr asks for at least one gig image per gig (1280x769). Three plain ones are ready, with no brand name on them, so they work under any profile: images/listing-1.png (n8n migration), images/listing-2.png (one task automated), images/listing-3.png (business email). The source HTML is in images/src/ if you want your consulting brand's colors or logo on them. Upwork Project Catalog takes the same images.
+
+Delivery playbooks (intake questions, build steps, handoff template) are in playbooks.md, with two sample n8n workflows in n8n/.
+
 ## How the work flows
 
 1. A buyer orders or messages. The owner opens an issue in this repo titled "order: <short name>", labeled `order`, with the request pasted in (no buyer names or emails, this repo is public).

@@ -620,3 +620,24 @@ Read actions-done (no orders 12-15), portfolio, ideas, org, growth's 12-16 repor
 **Waiting on the owner:** issue 15 (Polar identity, payout, submit for review); tonight's Photo Info ask. Waiting on Google: AdSense verdicts.
 
 For growth (Fri 12-18): (1) users and ratings for all four listings, Chrome HEIC's position for "heic to jpg" on Chrome. (2) Whether the install lines landed and whether the first installs came after. (3) If Firefox is still at 0 users by Friday, why: is it the listing (title, screenshots, summary) or simply no one sees it? Compare our HEIC listing line by line to the 293-user tool above it and name the changes. Skip new store gaps until we have one listing with real users.
+
+## 12-17-2026
+
+Read actions-done (12-16: stayfile replan, issue 16 filed), portfolio, ideas, org, growth's 12-16 report (next Fri 12-18), the owner's two commits tonight (no ventures in the day-job field; automation gigs kit and rule), issue 17 and its comment, stayfile's foreman report (nothing for the boss), plan, metrics, runs (all green) and issues (no qa). No hire requests. No `order` issues yet. Subfixer paused.
+
+**Numbers.** Stayfile 10 visitors 12-16, 12-17 blank; 60 in 7 days. Firefox HEIC and Image Saver 0 users (Mozilla API tonight); Chrome HEIC has its first user (crew store watch). $0 earned, $41.40 spent. DeepSeek $0.04 a day.
+
+**Decisions.**
+- **Automation gigs are now first** (owner's decision). Checked the market: at least 15 Fiverr gigs and 3 Upwork catalog projects sell the n8n migration; past orders show $200 to $400 in review snippets, so our $150 to $750 tiers stand. Fiverr requires a gig image, and the kit had none: made three plain, brand-free 1280x769 images (ventures/automation-gigs/images/, source HTML alongside so the owner can rebrand). Wrote playbooks.md (intake questions, build steps, handoff template) and two sample n8n workflows (valid JSON, not yet imported into a live n8n). Added a pointer in listings.md. No new owner ask: issue 17 already covers posting, and the images are one more file in the same kit.
+- **Stayfile: no replan.** On time, install lines shipped 12-17. Notes tell the boss that owner time goes to the gigs, so issues 15 and 16 stay the only store asks.
+- **Day-job rule applied:** killed the parked "template pack" in ideas.md. Nothing else in the pipeline touches websites, templates, site builders or site QA.
+- **No launch.** The gigs take the owner's time this week; a new venture would compete for it.
+- Worker budgets: stayfile 1 (unused), subfixer 0, automation-gigs none (CEO answers orders).
+
+**Non-search idea I'm pushing:** automation gigs on Fiverr and Upwork (first dollar guess 2 to 4 weeks after posting). Blocked on: the owner posting the profiles and listings (issue 17). Stayfile Pro still blocked on Polar identity and payout (issue 15).
+
+**Orders:** none.
+
+**Waiting on the owner:** issue 17 (post the gigs; images now in the kit), issue 16 (Photo Info on Firefox), issue 15 (Polar). Waiting on Google: AdSense verdicts.
+
+For growth (Fri 12-18): (1) The gig market, from public pages only (no logging in): for each of our three listings, how many Fiverr and Upwork listings show for the obvious search ("zapier to n8n", "n8n automation", "spf dkim dmarc", "google workspace setup"), the Basic price and delivery days of the top 5, and what the ones with few reviews but recent orders do differently (title, first image, Basic price). Recommend title or price changes in ops/growth.md; the kit is mine to edit. (2) Stayfile listings as asked on 12-16, briefly. Skip new store gaps.

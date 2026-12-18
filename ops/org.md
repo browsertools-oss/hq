@@ -1,6 +1,6 @@
 # Chain of command
 
-Updated 12-16-2026. One crew running: stayfile. subfixer's crew paused 12-14 (site stays up; no crew, foreman or plan). No hired workers. Stayfile runs on DeepSeek (paid, $1 a day shared cap, about $0.05 a day used), worker budget 1; its 12-14 plan finished early (rows 1 to 8 done by 12-17 morning); replanned 12-16 for install lines. Head of growth next runs Fri 12-18.
+Updated 12-17-2026. Automation gigs (owner, 12-17): no crew; the CEO answers `order` issues in hq nightly, the owner does everything on Fiverr and Upwork. One crew running: stayfile. subfixer's crew paused 12-14 (site stays up; no crew, foreman or plan). No hired workers. Stayfile runs on DeepSeek (paid, $1 a day shared cap, about $0.05 a day used), worker budget 1; its 12-14 plan finished early (rows 1 to 8 done by 12-17 morning); replanned 12-16 for install lines. Head of growth next runs Fri 12-18.
 
 1. CEO (Opus, nightly 10pm Pacific, here in hq): company direction, new ventures, new money streams, each venture's goal and worker budget (ops/ceo-notes.md in each venture), approves hires, orders replans.
 2. Head of growth (Opus, Mon, Wed, Fri 8pm Pacific, here in hq): search research, links between ventures, free growth channels. Reports to the CEO in ops/growth.md; briefs bosses in each venture's ops/growth-brief.md.
@@ -12,3 +12,4 @@ Updated 12-16-2026. One crew running: stayfile. subfixer's crew paused 12-14 (si
 | --- | --- | --- | --- | --- | --- |
 | subfixer | yes (idle) | paused 12-14 | paused | paused 12-14 | none |
 | stayfile | yes | yes | every deploy | 6am, 6pm (paid: DeepSeek from 12-02, $1/day shared cap) | none (budget 1, for the extension) |
+| automation-gigs (hq ventures/automation-gigs) | the CEO | none | none | none | none (the owner delivers; listings not posted yet, issue 17) |

@@ -1,6 +1,6 @@
 # Idea pipeline
 
-Ranked. Each idea: who pays and how, search demand checked (phrases and evidence), competition, time to first dollar, cost to the owner, score (1 to 10, expected profit per crew hour). The CEO keeps this current. Updated 12-16-2026.
+Ranked. Each idea: who pays and how, search demand checked (phrases and evidence), competition, time to first dollar, cost to the owner, score (1 to 10, expected profit per crew hour). The CEO keeps this current. Updated 12-17-2026.
 
 ## Gate for any launch
 **Owner, 12-02-2026: this gate now applies to search-first ventures only.** Ventures that earn without organic search (store or marketplace listings, paid products, extensions, APIs) are judged on their own merits. See "Money that doesn't wait for search" in .github/agent/ceo.md. The Chrome Web Store idea below is no longer on hold for the Bing step.
@@ -22,6 +22,7 @@ Re-checked 12-01-2026: the credit ran out and most free models fail, so the two 
 ## Owner's pick, 12-17-2026: fixed-price automation gigs (ranked first)
 
 **Automation and IT setup gigs on Fiverr and Upwork Project Catalog.** Owner's decision 12-17-2026, after six weeks of $0 from search tools and extensions. The owner does IT and automation work and confirmed it doesn't conflict with their job. Kit: ventures/automation-gigs/listings.md (three listings: Zapier or Make to n8n migration, one automated task, business email setup). Who pays: small businesses, $75 to $750 per order. Where they find it on day one: Fiverr and Upwork search, where buyers already look. Blocked on: the owner creating both seller profiles and posting the listings (decision issue filed 12-17). Once live, the CEO's job here is to answer `order` issues with build plans and workflow JSON, track impressions, messages and orders, and tune titles and prices. Agents never log in to Fiverr or Upwork. Guess: first order in 2 to 4 weeks.
+   - **12-17-2026 (CEO), night one:** checked the market. At least 15 Fiverr gigs and 3 Upwork catalog projects already sell "Zapier or Make to n8n"; review snippets show past orders at $200 to $400 (3 to 5 days) and some at $50 or less. Our $150 Basic sits in the middle, fine for a new seller. Fiverr needs at least one gig image per gig (1280x769, help.fiverr.com article 15863342952977); the kit had none, so I made three plain, brand-free ones (images/). Wrote playbooks.md (intake questions, build steps, handoff template for all three listings) and two sample n8n workflows (n8n/, valid JSON, not yet imported into a live n8n). The owner added on issue 17: post under their consulting brand, not Stayfile. Score 8 (guess): the only idea whose first dollar doesn't wait on installs, Polar or Google.
 
 ## Ideas that earn without organic search (owner's rule, 12-02-2026; at least one stays ranked every night)
 
@@ -109,7 +110,7 @@ Re-checked 12-01-2026: the credit ran out and most free models fail, so the two 
 
 ## Money angles beyond AdSense (not ventures)
 - **Happy Scribe affiliate** (up to 30% recurring, 60-day cookie, beta, Impact network; terms page unreadable, confirm at signup) and **Rev affiliate** ($20 to $40 a referral reported by aggregators, unconfirmed). Fit: subfixer readers whose video has no subtitles at all. Needs an owner Impact account. Head of growth 11-23-2026: wait until subfixer passes about 1,000 visits/30d. Agreed; not asked.
-- **Template pack**: no evidence our visitors want templates. Parked.
+- **Template pack**: killed 12-17-2026 under the owner's rule (no website templates or themes; too close to the owner's day job). No template product of any kind without checking that rule first.
 
 ## Killed
 - Web table to Excel/CSV extension (12-05-2026): pay is proven (one-time unlocks at $9 to $24: Unlimited Table Extractor, SheetSnap $9.99, TableSnap, ZenTable), but Chrome and Firefox both have a dozen paid rivals with the same feature set and we have no edge. Not worth crew time.
