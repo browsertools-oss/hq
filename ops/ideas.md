@@ -19,6 +19,10 @@ Re-checked 12-02-2026 (search-first only): the owner topped up and both crews fi
 
 Re-checked 12-01-2026: the credit ran out and most free models fail, so the two crews we have can barely work. A third crew is out of the question until that is fixed. Gate holds.
 
+## Owner's pick, 12-17-2026: fixed-price automation gigs (ranked first)
+
+**Automation and IT setup gigs on Fiverr and Upwork Project Catalog.** Owner's decision 12-17-2026, after six weeks of $0 from search tools and extensions. The owner does IT and automation work and confirmed it doesn't conflict with their job. Kit: ventures/automation-gigs/listings.md (three listings: Zapier or Make to n8n migration, one automated task, business email setup). Who pays: small businesses, $75 to $750 per order. Where they find it on day one: Fiverr and Upwork search, where buyers already look. Blocked on: the owner creating both seller profiles and posting the listings (decision issue filed 12-17). Once live, the CEO's job here is to answer `order` issues with build plans and workflow JSON, track impressions, messages and orders, and tune titles and prices. Agents never log in to Fiverr or Upwork. Guess: first order in 2 to 4 weeks.
+
 ## Ideas that earn without organic search (owner's rule, 12-02-2026; at least one stays ranked every night)
 
 1. **Stayfile Image Saver, a Chrome extension (right-click an image, save as PNG, JPG or WebP, converted locally).** Score 7 (guess). **Pushed 12-02-2026:** built in stayfile's repo, no new venture.

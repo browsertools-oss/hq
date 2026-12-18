@@ -1,0 +1,61 @@
+# Automation gigs: listing kit
+
+Owner's decision, 12-17-2026: sell fixed-price automation and IT setup work on Fiverr (gigs) and Upwork (Project Catalog). Both are storefronts that buyers already browse, so nothing waits on Google. The owner pastes these into the sites and talks to buyers. Agents never log in to either site and never send messages there (both ban bots on accounts).
+
+## Positioning
+
+Thousands of sellers already offer "Zapier, Make, n8n, anything" from $20. Don't compete on price or tool lists. Compete on:
+
+- A US-based IT generalist who replies in plain English and fixes the whole problem, not one zap.
+- One clear result per listing, with a fixed price and a written handoff (a short doc and a screen recording).
+- Small businesses and solo owners, not developers.
+
+## Listing 1: Move your Zapier or Make automations to n8n and cut your monthly bill
+
+Why first: the buyer can measure the saving, so it's easy to say yes. Several sellers on both sites already sell this exact result.
+
+- Basic $150, 3 days: up to 3 existing zaps or scenarios rebuilt in n8n (n8n Cloud, or your own server if you already have one), tested side by side, then switched over.
+- Standard $350, 5 days: up to 10 workflows, plus error alerts by email.
+- Premium $750, 10 days: up to 25 workflows, n8n set up on a small server you own (about $6 a month), backups, and a 30 minute handoff call.
+
+Description:
+
+> Zapier and Make bill for every step. n8n counts a whole run as one, and you can host it yourself. I'll rebuild your current automations in n8n, run both side by side until the results match, then switch you over. You get a one page doc of what runs where and a short screen recording. If a workflow can't move cleanly, I'll tell you before you pay for it.
+
+Requirements to ask the buyer for: a list or screenshots of the zaps or scenarios, the apps involved, whether they want n8n Cloud or self-hosted.
+
+## Listing 2: Automate one manual task in your business
+
+- Basic $100, 3 days: one workflow, up to 2 apps (for example, form to spreadsheet to email).
+- Standard $250, 5 days: one workflow, up to 5 apps, with conditions and error alerts.
+- Premium $500, 7 days: up to 3 related workflows, plus an AI step (sort, summarize or draft) where it helps.
+
+Description:
+
+> Tell me the task you do by hand every week. I'll build it in the tool you already pay for (Zapier, Make or n8n), test it on your real data, and hand it over with a short doc and recording. Fixed price, no hourly surprises.
+
+## Listing 3: Set up your business email so it lands in the inbox
+
+- Basic $75, 2 days: check and fix SPF, DKIM and DMARC for one domain on Google Workspace or Microsoft 365.
+- Standard $200, 4 days: the above, plus a new Workspace or 365 setup or a mailbox move, for up to 5 users.
+- Premium $400, 7 days: up to 15 users, shared inboxes and groups, 2-step sign-in turned on for everyone, and a one page admin guide.
+
+Description:
+
+> If your emails end up in spam or you get "unauthenticated sender" warnings, the fix is usually three DNS records. I'll check yours, fix them at your domain host, and send you proof that mail now passes. I can also set up or move your Google Workspace or Microsoft 365 accounts.
+
+## Profile (both sites)
+
+Title: IT and automation for small businesses: n8n, Zapier, Google Workspace
+
+> I set up the IT and automation small businesses don't have time for: moving automations to n8n to cut costs, connecting the apps you already use, and making sure your email gets delivered. Fixed prices, plain English, and everything is documented when I hand it over.
+
+## How the work flows
+
+1. A buyer orders or messages. The owner opens an issue in this repo titled "order: <short name>", labeled `order`, with the request pasted in (no buyer names or emails, this repo is public).
+2. The CEO, or a crew the CEO hires for this, replies on the issue within a day with: questions to ask the buyer, a build plan, and the n8n workflow JSON or setup steps where that's possible.
+3. The owner reviews it, does the parts that need the buyer's accounts, and delivers.
+
+## Numbers to watch (in ops/portfolio.md)
+
+Listings live, impressions and clicks (both sites show them to sellers), messages, orders, dollars. Guess: first order within 2 to 4 weeks of going live; new sellers usually win early orders by replying fast and pricing the Basic tier low.
