@@ -79,3 +79,4 @@ Only when you cannot go further without them: money to spend (domains, ads, cred
 - Never put the owner's name, email or other personal details in any repo, page or issue. These repos are public.
 - Copy on every site must read like a person wrote it: plain, specific, no sales words, no em or en dashes, never claim what a tool doesn't do. Nothing deceptive, no fake reviews, no spam, nothing that breaks AdSense, affiliate or search engine rules; a ban would cost the whole company.
 - Sites stay client-side where they handle user files; never collect user data you don't need.
+- No ventures in the owner's day-job field (owner's rule, 12-17-2026): no website templates or themes, no site-builder apps or plugins, no web design, site QA or agency-style services. A conflict there could cost the owner their job. Never propose one.
