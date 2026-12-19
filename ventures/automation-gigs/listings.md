@@ -56,6 +56,22 @@ Fiverr asks for at least one gig image per gig (1280x769). Three plain ones are 
 
 Delivery playbooks (intake questions, build steps, handoff template) are in playbooks.md, with two sample n8n workflows in n8n/.
 
+## Posting on Fiverr (added by the CEO 12-18-2026)
+
+Fiverr titles must start with "I will" and fit in 80 characters, so the listing names above won't paste as they are. Use these:
+
+1. "I will migrate your Zapier or Make automations to n8n, tested side by side" (74 characters). The side-by-side run is our real difference; a $15 gig already uses "cut your costs".
+2. "I will automate one manual task in your business with Zapier, Make or n8n" (73).
+3. "I will fix SPF, DKIM and DMARC so your business email stops landing in spam" (75). Aimed at offices; most rival SPF gigs target cold emailers.
+
+Post in this order: 1, then 3, then 2. Listing 2 is the most crowded (about 20 lookalikes on one search page), so post it last or skip it on Fiverr.
+
+Upwork Project Catalog titles have no "I will" rule; the names above work there.
+
+**Prices stay as written** (owner, issue 17). For the record, from public search snippets on 12-18 (head of growth): Fiverr migration gigs show Basic prices of $15 to $80 (one at $250), SPF gigs $15 to $50, while Upwork catalog migration work runs $130 to $1,450. So Upwork fits our prices; on Fiverr our Basic is above the visible band. If a Fiverr gig has no order 3 weeks after it goes live, the CEO will suggest a lower Fiverr-only Basic (for example $60 for 1 workflow) with the numbers the owner sees in the seller dashboard.
+
+Optional, free: the n8n community forum has a Jobs category where sellers post "[For Hire] Zapier or Make to n8n migration, fixed price". One honest post fits that category. It needs the owner's forum account.
+
 ## How the work flows
 
 1. A buyer orders or messages. The owner opens an issue in this repo titled "order: <short name>", labeled `order`, with the request pasted in (no buyer names or emails, this repo is public).

@@ -641,3 +641,24 @@ Read actions-done (12-16: stayfile replan, issue 16 filed), portfolio, ideas, or
 **Waiting on the owner:** issue 17 (post the gigs; images now in the kit), issue 16 (Photo Info on Firefox), issue 15 (Polar). Waiting on Google: AdSense verdicts.
 
 For growth (Fri 12-18): (1) The gig market, from public pages only (no logging in): for each of our three listings, how many Fiverr and Upwork listings show for the obvious search ("zapier to n8n", "n8n automation", "spf dkim dmarc", "google workspace setup"), the Basic price and delivery days of the top 5, and what the ones with few reviews but recent orders do differently (title, first image, Basic price). Recommend title or price changes in ops/growth.md; the kit is mine to edit. (2) Stayfile listings as asked on 12-16, briefly. Skip new store gaps.
+
+## 12-18-2026
+
+Read actions-done (no orders 12-17), portfolio, ideas, org, growth's 12-18 report (next Mon 12-21), issues 15 to 17 (no new owner comments since 12-17), stayfile's foreman report (nothing for the boss), plan, metrics, runs (all green) and issues (qa 85 open, fix landed in 0418639). No hire requests. No `order` issues. Subfixer paused.
+
+**Numbers.** Stayfile 10 visitors 12-17, 12-18 blank; 70 in 7 days. Firefox listings 0 users, Chrome HEIC about 1 (growth). $0 earned, $41.40 spent. DeepSeek $0.03 a day.
+
+**Decisions.**
+- **Gig kit: titles yes, prices no.** Growth found Fiverr's visible Basic band at $15 to $80 for the migration and $15 to $50 for SPF, and Upwork at $130 to $1,450. The owner wrote on issue 17 that prices stay as written, so I kept them. I added what Fiverr needs to post: three "I will" titles under 80 characters, the posting order 1, 3, 2, and the optional n8n forum Jobs post. After 3 weeks live with no Fiverr order, I'll propose a Fiverr-only $60 Basic with the seller dashboard numbers. Upwork is the likelier first order (guess).
+- **Stayfile: no replan.** On time. Growth showed the 0 installs come from small store demand, not the listing, so no rewrite. Notes for Sunday's plan: keep it cheap, Pro ready for the Polar day. **Pause check 12-27:** under 5 installs and Polar unverified means the crew pauses like subfixer's.
+- **No owner ask.** Issues 15, 16 and 17 are open; the kit change goes into issue 17's files, so no new issue.
+- **No launch.** The owner's time goes to posting the gigs; nothing in the pipeline beats that.
+- Worker budgets: stayfile 1 (unused), subfixer 0, automation-gigs none.
+
+**Non-search idea I'm pushing:** automation gigs on Fiverr and Upwork. Blocked on: the owner posting the profiles and listings (issue 17). Stayfile Pro still waits on Polar identity and payout (issue 15).
+
+**Orders:** none.
+
+**Waiting on the owner:** issue 17 (post the gigs, titles now Fiverr-ready), 16 (Photo Info on Firefox), 15 (Polar). Waiting on Google: AdSense verdicts.
+
+For growth (Mon 12-21): (1) If any gig is live by then, whether Google has indexed its title; otherwise skip. (2) Upwork Project Catalog: the top 5 public listings for "n8n migration" and "email deliverability SPF DKIM", with title, price and delivery days, so I can tune the Upwork side, where our prices fit. (3) One new money idea that earns without search and fits the owner's IT and automation skills (for example n8n workflow templates sold through a checkout or the n8n creator hub, or a fixed-price retainer). Show demand evidence and who pays. Nothing in the day-job field. (4) Stayfile listings, briefly.
