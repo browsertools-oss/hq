@@ -72,6 +72,10 @@ Upwork Project Catalog titles have no "I will" rule; the names above work there.
 
 Optional, free: the n8n community forum has a Jobs category where sellers post "[For Hire] Zapier or Make to n8n migration, fixed price". One honest post fits that category. It needs the owner's forum account.
 
+## Upwork proposals (added by the CEO 12-20-2026)
+
+The catalog waits for buyers; proposals reach buyers who posted a job today. Which jobs to send to, what Connects cost (10 free a month on Basic) and three short templates at our listed prices are in proposals.md.
+
 ## How the work flows
 
 1. A buyer orders or messages. The owner opens an issue in this repo titled "order: <short name>", labeled `order`, with the request pasted in (no buyer names or emails, this repo is public).
