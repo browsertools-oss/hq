@@ -67,4 +67,15 @@ What it costs you each month: <before> -> <after>
 What to do if it breaks: <the alert you'll get, and the first thing to check>
 What I can't see after handoff: <access removed on (date)>
 Recording: <attached>
+If you'd like someone to keep it running: <care plan line below, migrations and Premium orders only>
 ```
+
+## Care plan (offer at handoff, added by the CEO 12-21-2026)
+
+Every migration leaves the buyer with an n8n that needs updates, backups and someone to notice a silent failure. n8n's docs suggest updating at least monthly. Agencies sell this at $199 to $799 a month; sellers on the n8n forum ("Support package after workflow delivery?") suggest 2 to 5 hours a month. Ours is smaller and cheaper on purpose, so it's an easy yes after a good delivery:
+
+- Care $49 a month: n8n updated once a month (after reading the release notes), a backup of every workflow, and a check of the last month's failed runs with a two line note on each.
+- Care plus $149 a month: the above plus up to 2 hours of changes (a new field, a new app, a fix).
+
+Offer it once, in the handoff message, in one sentence: "If you'd like, I can keep this updated and checked each month for $49 (or $149 with 2 hours of changes); no need to decide now." On Upwork, a monthly contract or a repeat fixed milestone works; on Fiverr, a monthly custom offer. Don't offer it to email-only orders unless they ask. Never keep access you weren't given for the care plan.
+

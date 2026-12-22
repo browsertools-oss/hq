@@ -8,6 +8,8 @@ Each proposal costs Connects. The number shows on each job post before you apply
 
 ## Which jobs to send to
 
+**Update 12-21-2026 (head of growth, from public search snippets):** of about 20 indexed open n8n jobs, not one asks for a Zapier or Make migration, and only one asks for SPF, DKIM and DMARC. Buyers with those two problems buy from the catalog. Most n8n jobs are builds: $350 to $1,600 fixed for CRM and integration work is the common band. So: the catalog listings first, then send proposals only to n8n build jobs, using Template 4. Skip migration and email proposals unless one shows up that passes the filter.
+
 Search: "n8n", "zapier to n8n", "migrate make to n8n", "SPF DKIM DMARC", "emails going to spam", "google workspace setup".
 
 Send only when all of these hold:
@@ -51,6 +53,16 @@ Keep it under 120 words. Lead with their problem, in their words. Ask one questi
 > One question: [which services send email as your domain besides your mailbox, for example a newsletter tool or your website form?]
 >
 > Fixed price: $75 for one domain (2 days), $200 if you also need a new Workspace or 365 setup or a mailbox move (4 days).
+
+### Template 4: an n8n build job ($350 to $1,600 posted)
+
+> You want [their outcome in their words, for example "new HubSpot deals to create the project in ClickUp and ping the team"], running in n8n without someone watching it.
+>
+> How I'd do it: [2 or 3 workflows, named by what they do], each tested on your real records, with an error alert to your email, so a failure doesn't go unnoticed. Handoff is a short doc and a screen recording.
+>
+> One question: [the one thing in the post that decides the time, for example "is your n8n on Cloud or self-hosted?"]
+>
+> Fixed price: $[quote], [days] days. [Up to 3 related workflows is $500 in 7 days; quote more only for more workflows, and say how many.]
 
 ## After sending
 

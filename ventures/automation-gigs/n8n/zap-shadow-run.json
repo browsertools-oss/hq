@@ -1,0 +1,72 @@
+{
+  "name": "Shadow-run a Zap in n8n before you switch (Zapier to n8n migration starter)",
+  "nodes": [
+    {
+      "parameters": {
+        "content": "## Shadow-run a Zap before you switch\n\n1. In the Zap you're moving, add a last step: Webhooks by Zapier > POST, URL = this workflow's production webhook URL with ?zap=<the Zap's name>, payload = the trigger's data.\n2. Activate this workflow. Every time the Zap runs, a row lands in the Parity log sheet (columns: received_at, zap, payload).\n3. Build the n8n version of the Zap next to it. When a week of rows matches what the Zap did, turn the Zap off and point the trigger at n8n.\n\nSet your error workflow in Settings so a failed run emails you.",
+        "height": 340,
+        "width": 420
+      },
+      "id": "3f1a9c20-6d2e-4b7a-9e55-000000000001",
+      "name": "How to use",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [0, 0]
+    },
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "zap-shadow",
+        "responseMode": "onReceived",
+        "options": {}
+      },
+      "id": "3f1a9c20-6d2e-4b7a-9e55-000000000002",
+      "name": "Zap sends a copy",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [480, 200],
+      "webhookId": "3f1a9c20-6d2e-4b7a-9e55-0000000000aa"
+    },
+    {
+      "parameters": {
+        "mode": "manual",
+        "assignments": {
+          "assignments": [
+            { "id": "a1", "name": "received_at", "type": "string", "value": "={{ $now.toISO() }}" },
+            { "id": "a2", "name": "zap", "type": "string", "value": "={{ $json.query.zap || 'unnamed' }}" },
+            { "id": "a3", "name": "payload", "type": "string", "value": "={{ JSON.stringify($json.body) }}" }
+          ]
+        },
+        "options": {}
+      },
+      "id": "3f1a9c20-6d2e-4b7a-9e55-000000000003",
+      "name": "Shape the row",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [700, 200]
+    },
+    {
+      "parameters": {
+        "operation": "append",
+        "documentId": { "__rl": true, "mode": "id", "value": "PASTE_SHEET_ID" },
+        "sheetName": { "__rl": true, "mode": "name", "value": "Parity log" },
+        "columns": {
+          "mappingMode": "autoMapInputData",
+          "value": {},
+          "matchingColumns": []
+        },
+        "options": {}
+      },
+      "id": "3f1a9c20-6d2e-4b7a-9e55-000000000004",
+      "name": "Add to Parity log",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.5,
+      "position": [920, 200]
+    }
+  ],
+  "connections": {
+    "Zap sends a copy": { "main": [[{ "node": "Shape the row", "type": "main", "index": 0 }]] },
+    "Shape the row": { "main": [[{ "node": "Add to Parity log", "type": "main", "index": 0 }]] }
+  },
+  "settings": { "executionOrder": "v1" }
+}

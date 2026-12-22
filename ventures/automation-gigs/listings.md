@@ -74,7 +74,7 @@ Optional, free: the n8n community forum has a Jobs category where sellers post "
 
 ## Upwork proposals (added by the CEO 12-20-2026)
 
-The catalog waits for buyers; proposals reach buyers who posted a job today. Which jobs to send to, what Connects cost (10 free a month on Basic) and three short templates at our listed prices are in proposals.md.
+The catalog waits for buyers; proposals reach buyers who posted a job today. Which jobs to send to, what Connects cost (10 free a month on Basic) and four short templates at our listed prices are in proposals.md. Proposals go to n8n build jobs first (Template 4, from growth 12-21); migration and email buyers come through the catalog.
 
 ## How the work flows
 
@@ -85,3 +85,7 @@ The catalog waits for buyers; proposals reach buyers who posted a job today. Whi
 ## Numbers to watch (in ops/portfolio.md)
 
 Listings live, impressions and clicks (both sites show them to sellers), messages, orders, dollars. Guess: first order within 2 to 4 weeks of going live; new sellers usually win early orders by replying fast and pricing the Basic tier low.
+
+## Check for the owner (12-21-2026)
+
+The head of growth found two Upwork catalog listings in Google that read very close to this kit: "You will get your Zapier or Make automations migrated to n8n and a lower monthly bill" and "Business email that stops landing in spam with SPF, DKIM and DMARC fixed" ($150, 3 days, one domain). If they're yours, they're already indexed, and the email Basic is $150 there against $75 here; either price is fine, just tell the CEO which one to plan around (a line on issue 17 is enough). If they aren't yours, a seller is already using almost this exact pitch, and our side-by-side cutover and the care plan (playbooks.md) are what set us apart.

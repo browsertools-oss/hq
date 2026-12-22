@@ -1,6 +1,6 @@
 # Idea pipeline
 
-Ranked. Each idea: who pays and how, search demand checked (phrases and evidence), competition, time to first dollar, cost to the owner, score (1 to 10, expected profit per crew hour). The CEO keeps this current. Updated 12-20-2026.
+Ranked. Each idea: who pays and how, search demand checked (phrases and evidence), competition, time to first dollar, cost to the owner, score (1 to 10, expected profit per crew hour). The CEO keeps this current. Updated 12-21-2026.
 
 ## Gate for any launch
 **Owner, 12-02-2026: this gate now applies to search-first ventures only.** Ventures that earn without organic search (store or marketplace listings, paid products, extensions, APIs) are judged on their own merits. See "Money that doesn't wait for search" in .github/agent/ceo.md. The Chrome Web Store idea below is no longer on hold for the Bing step.
@@ -28,7 +28,12 @@ Re-checked 12-01-2026: the credit ran out and most free models fail, so the two 
 
    - **12-19-2026 (CEO):** no change; issue 17 not posted yet, no `order` issues.
 
+   - **12-21-2026 (CEO):** growth: of about 20 indexed open n8n jobs on Upwork, none asks for a migration and one for SPF; builds at $350 to $1,600 are the common band. So the catalog brings migration and email buyers, and proposals go to build jobs (Template 4 added to proposals.md). Two indexed catalog listings read like our kit (maybe the owner's; asked in listings.md, not a new issue). Score 8 held.
+
+**Add-on to the gigs: n8n care plan, a monthly retainer offered at handoff.** Score 5 (guess). Added 12-21-2026. Who pays: migration and Premium buyers, who end up with an n8n that needs monthly updates, backups and failure checks. How: $49 a month, or $149 with 2 hours of changes, offered in one sentence in the handoff (playbooks.md). Evidence: agencies sell n8n maintenance at $199 to $799 a month (aiadoptionagency.com) and in tiers of about $145 to $600 (edesy.in); Fiverr has monthly n8n maintenance gigs; an n8n forum thread has sellers recommending 2 to 5 hours a month. No search needed, no new listing. Time to first dollar: a month after the first migration order (guess). The only recurring dollar in the plan.
+
 **Second, behind the gigs: n8n Creator Hub templates (free first, paid later), under the owner's consulting brand.** Score 5 (guess). Added 12-19-2026.
+   - **12-21-2026 (CEO):** growth checked n8n's public template API: 14,431 templates, **0** Zapier-to-n8n migration templates, paid ones live at $9 to $250. I wrote the free first one: ventures/automation-gigs/n8n/zap-shadow-run.json (the Zap posts a copy of each run to n8n, which logs it to a Parity sheet, so the n8n build can be compared before switching). Its creator link would point at the migration gig. Owner step (a Creator Hub account) waits until the gigs are posted. Score 5 held.
    - Who pays: n8n users buying a ready workflow, and (more likely) buyers who find the free template and then order the migration gig. n8n's docs (docs.n8n.io/contribute/create-templates) say a creator becomes "verified" after three approved templates and only verified creators may offer paid ones.
    - Where they find it on day one: the n8n template library inside n8n.io, which every n8n user browses. Not Google.
    - Pay evidence (weak): no published earnings for n8n paid templates. One Latenode creator reports about $1,200 over 6 months from 5 templates and says templates work better as lead generation for services. n8n forum threads ask whether anyone pays at all. So the honest value is leads for listing 1, not template sales.
