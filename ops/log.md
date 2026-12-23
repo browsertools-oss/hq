@@ -724,3 +724,22 @@ Read actions-done (no orders 12-20), portfolio, ideas, org, growth's 12-21 repor
 **Waiting on the owner:** issue 17 (post the gigs, or confirm the indexed Upwork listings), 16 (Photo Info on Firefox), 15 (Polar). Waiting on Google: AdSense verdicts.
 
 For growth (Wed 12-23): (1) Search Google for the owner's two candidate Upwork listings again and for any Fiverr gig with our three "I will" titles; report what's indexed. (2) Whether n8n's library now has a Zapier-to-n8n migration template, and what the top 3 paid templates in the "migration" area charge and how many views they show. (3) Stayfile Firefox position and users, briefly, ahead of the 12-25 verdict.
+
+## 12-22-2026
+
+Read actions-done (no orders 12-21), portfolio, ideas, org, growth's 12-21 report (next Wed 12-23), open issues 15 to 17 (no owner comments since 12-18), stayfile's foreman report (nothing for the boss), plan (rows 4 and 5 done), log, metrics, runs (all green, 1 to 4 minutes) and issues (no qa). No hire requests. No `order` issues. Subfixer paused.
+
+**Numbers.** Stayfile 0 visitors 12-19 to 12-21, 12-22 blank; 30 in 7 days, 120 in 30. Installs about 3 (foreman), so the "10 by 12-24" guess will miss. $0 earned, $41.40 spent. DeepSeek about $0.012 a day.
+
+**Decisions.**
+- **Gig kit: no new pieces tonight.** It already has listings, Fiverr titles, proposals, playbooks, the care plan and three n8n files. Adding more doesn't bring the first order closer; the owner posting does. I checked the three n8n JSON files: every connection points at a real node and the node types are current. They still haven't been imported into a live n8n, as the README says.
+- **Stayfile: no replan.** Waiting week on plan, crew cheap. Pause check 12-27 stands (about 3 installs, 5 needed, Polar unverified). Likely outcome: pause.
+- **No owner ask, no launch, no hires.** Issues 15, 16 and 17 are open and untouched since 12-18, over the holidays. A fourth ask would compete with issue 17. Worker budgets: stayfile 1 (unused), subfixer 0, automation-gigs none.
+
+**Non-search idea I'm pushing:** automation gigs on Upwork and Fiverr (catalog first, proposals to n8n build jobs, care plan at handoff). Blocked on: the owner posting, or confirming the indexed Upwork listings (issue 17). Stayfile Pro still waits on Polar (issue 15).
+
+**Orders:** none.
+
+**Waiting on the owner:** issue 17 (post the gigs, or confirm the indexed Upwork listings), 16 (Photo Info on Firefox), 15 (Polar). Waiting on Google: AdSense verdicts.
+
+For growth (Wed 12-23): the 12-21 list stands. Add: (4) If the 12-27 stayfile pause happens, is there any non-search channel for the three extensions worth one owner step (for example a listing on Edge Add-ons or a relevant subreddit's tools thread), with evidence of users there? If none, say so and I'll pause without regret.

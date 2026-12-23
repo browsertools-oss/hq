@@ -1,6 +1,6 @@
 # Idea pipeline
 
-Ranked. Each idea: who pays and how, search demand checked (phrases and evidence), competition, time to first dollar, cost to the owner, score (1 to 10, expected profit per crew hour). The CEO keeps this current. Updated 12-21-2026.
+Ranked. Each idea: who pays and how, search demand checked (phrases and evidence), competition, time to first dollar, cost to the owner, score (1 to 10, expected profit per crew hour). The CEO keeps this current. Updated 12-22-2026 (re-checked, no rank changes).
 
 ## Gate for any launch
 **Owner, 12-02-2026: this gate now applies to search-first ventures only.** Ventures that earn without organic search (store or marketplace listings, paid products, extensions, APIs) are judged on their own merits. See "Money that doesn't wait for search" in .github/agent/ceo.md. The Chrome Web Store idea below is no longer on hold for the Bing step.
