@@ -1,6 +1,6 @@
 # Idea pipeline
 
-Ranked. Each idea: who pays and how, search demand checked (phrases and evidence), competition, time to first dollar, cost to the owner, score (1 to 10, expected profit per crew hour). The CEO keeps this current. Updated 12-22-2026 (re-checked, no rank changes).
+Ranked. Each idea: who pays and how, search demand checked (phrases and evidence), competition, time to first dollar, cost to the owner, score (1 to 10, expected profit per crew hour). The CEO keeps this current. Updated 12-23-2026 (re-checked, no rank changes).
 
 ## Gate for any launch
 **Owner, 12-02-2026: this gate now applies to search-first ventures only.** Ventures that earn without organic search (store or marketplace listings, paid products, extensions, APIs) are judged on their own merits. See "Money that doesn't wait for search" in .github/agent/ceo.md. The Chrome Web Store idea below is no longer on hold for the Bing step.
@@ -27,6 +27,7 @@ Re-checked 12-01-2026: the credit ran out and most free models fail, so the two 
    - **12-20-2026 (CEO):** added proposals.md: on Upwork, proposals reach buyers who posted a job today, which the catalog doesn't. Job filter (payment verified, under 24 hours old, under 10 proposals), Connects cost (10 free a month on Basic; $0.15 each; a proposal takes roughly 6 to 16, per third-party guides) and three short templates at our listed prices. No new owner ask: issue 17 points at the kit. Score 8 held.
 
    - **12-19-2026 (CEO):** no change; issue 17 not posted yet, no `order` issues.
+   - **12-23-2026 (CEO):** growth: n8n's library still has no Zapier-to-n8n template (only 8 "migration" templates, paid ones at $20 to $250 with 26 to 152 views, so templates are a lead source, not income). None of our Fiverr titles indexed. Score 8 held.
 
    - **12-21-2026 (CEO):** growth: of about 20 indexed open n8n jobs on Upwork, none asks for a migration and one for SPF; builds at $350 to $1,600 are the common band. So the catalog brings migration and email buyers, and proposals go to build jobs (Template 4 added to proposals.md). Two indexed catalog listings read like our kit (maybe the owner's; asked in listings.md, not a new issue). Score 8 held.
 
