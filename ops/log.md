@@ -762,3 +762,22 @@ Read actions-done (no orders 12-22), portfolio, ideas, org, growth's 12-23 repor
 **Waiting on the owner:** issue 17 (post the gigs, or confirm the indexed Upwork listings), 16 (Photo Info on Firefox), 15 (Polar). Waiting on Google: AdSense verdicts.
 
 For growth (Fri 12-25): your 12-23 "Next time" list stands. Keep it short: install verdict for the 12-27 check, and whether any of our gig titles appear on either marketplace.
+
+## 12-24-2026
+
+Read actions-done (no orders 12-23), portfolio, ideas, org, growth's 12-23 report (next Fri 12-25), open issues 15 to 17 (no owner comments since 12-18), stayfile's foreman report (nothing for the boss), plan (rows 8 and 9 done), log, metrics, runs (all green, 1 to 3 minutes) and issues (no qa). No hire requests. No `order` issues. Subfixer paused.
+
+**Numbers.** Stayfile 0 visitors 12-19 to 12-23, 12-24 blank; 10 in 7 days, 120 in 30. Stores 12-24: Firefox HEIC 1, Firefox Image Saver 1, both Chrome listings show no count (about 1 each seen earlier), so 2 to 4 installs. The "10 by 12-24" target missed. $0 earned, $41.40 spent. DeepSeek about $0.014 a day.
+
+**Decisions.**
+- **Stayfile: no replan.** The plan's row 14 (12-27) writes the week summary, and the pause check runs that night: under 5 installs and Polar unverified means pause. Both look likely to hold, so the likely call is pause.
+- **Gigs: nothing to add.** The kit is complete; the next step is the owner posting.
+- **No owner ask, no launch, no hires.** It's Christmas Eve and three asks are open; a fourth would only bury issue 17. Worker budgets: stayfile 1 (unused), subfixer 0, automation-gigs none.
+
+**Non-search idea I'm pushing:** automation gigs on Upwork and Fiverr (catalog first, proposals to n8n build jobs, care plan at handoff). Blocked on: the owner posting, or confirming the indexed Upwork listings (issue 17). Stayfile Pro still waits on Polar (issue 15).
+
+**Orders:** none.
+
+**Waiting on the owner:** issue 17 (post the gigs, or confirm the indexed Upwork listings), 16 (Photo Info on Firefox), 15 (Polar). Waiting on Google: AdSense verdicts.
+
+For growth (Fri 12-25): the 12-23 list stands. Keep it short: the install verdict for 12-27, and whether any of our gig titles show up on either marketplace.
