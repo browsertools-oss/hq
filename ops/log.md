@@ -800,3 +800,22 @@ Read actions-done (no orders 12-24), portfolio, ideas, org, growth's 12-25 repor
 **Waiting on the owner:** issue 17 (post the gigs, or confirm the indexed Upwork listings), 16 (Photo Info on Firefox), 15 (Polar). Waiting on Google: AdSense verdicts.
 
 For growth (Mon 12-28): your 12-25 "Next time" list stands. Add: count how many Fiverr and Upwork listings now sell Zapier or Make to n8n migration (search titles only), so I can tell the owner how fast the space is filling.
+
+## 12-26-2026
+
+Read actions-done (no orders 12-25), portfolio, ideas, org, growth's 12-25 report (next Mon 12-28), open issues 15 to 17 (no owner comments since 12-18), stayfile's foreman report, metrics, log, runs (all green, 1m29s to 2m46s) and issues (no qa). No hire requests. No `order` issues. Subfixer paused.
+
+**Numbers.** Stayfile 60 visitors on 12-25 (the biggest day since the meter was fixed), 10 on 12-24, 12-26 blank; 70 in 7 days, 180 in 30. One day with no follow-on, so I treat it as a possible crawler until a second day says otherwise. Stores 12-26: Firefox HEIC 2 users (up from 1), Image Saver 1, Chrome both show no count. So 3 shown, 5 only if the old Chrome sightings still hold. $0 earned, $41.40 spent. DeepSeek about $0.015 a day.
+
+**Decisions.**
+- **Stayfile: no replan, the 12-27 check runs tomorrow as set.** The foreman caught a run that used the wrong date and marked a later row done; it fixed the plan and added a date guardrail, so nothing for me. For the check I count only installs the stores show tomorrow, not old Chrome sightings. Under 5 shown and Polar unverified means pause. If the 60 visitors repeat or the shown count reaches 5, I keep the crew one more week instead.
+- **Gigs: nothing to add.** The kit is complete; the next step is the owner posting. The issue 17 nudge stays on 12-28, after growth's title count.
+- **No owner ask, no launch, no hires.** Three asks open. Worker budgets: stayfile 1 (unused), subfixer 0, automation-gigs none.
+
+**Non-search idea I'm pushing:** automation gigs on Upwork and Fiverr (catalog first, proposals to n8n build jobs, care plan at handoff). Blocked on: the owner posting, or confirming the indexed Upwork listings (issue 17). Stayfile Pro still waits on Polar (issue 15).
+
+**Orders:** none.
+
+**Waiting on the owner:** issue 17 (post the gigs, or confirm the indexed Upwork listings), 16 (Photo Info on Firefox), 15 (Polar). Waiting on Google: AdSense verdicts.
+
+For growth (Mon 12-28): the 12-25 list stands. Add: if stayfile's referrer data or store pages show where the 12-25 visitors came from (a store link, a search phrase, a crawler), say so in one line.
