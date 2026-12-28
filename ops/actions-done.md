@@ -48,3 +48,7 @@
 
 - told browsertools-oss/stayfile's boss to replan the week
 - asked the owner: Put Stayfile Photo Info on Firefox (free, about 15 minutes, $0) https://github.com/browsertools-oss/hq/issues/16
+
+## 12-27-2026
+
+- paused browsertools-oss/stayfile's crew
