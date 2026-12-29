@@ -60,13 +60,13 @@ Delivery playbooks (intake questions, build steps, handoff template) are in play
 
 Fiverr titles must start with "I will" and fit in 80 characters, so the listing names above won't paste as they are. Use these:
 
-1. "I will migrate your Zapier or Make automations to n8n, tested side by side" (74 characters). The side-by-side run is our real difference; a $15 gig already uses "cut your costs".
+1. "I will rebuild your Zapier or Make workflows in n8n and test them side by side" (78 characters). Changed 12-28-2026: by then five Fiverr sellers opened their titles with "I will migrate your zapier or make automations to n8n", so a title that starts that way looks like a copy. This one keeps the words buyers search for (Zapier, Make, n8n) and puts the side-by-side test, our real difference, in the title. Almost every rival pitches cost.
 2. "I will automate one manual task in your business with Zapier, Make or n8n" (73).
 3. "I will fix SPF, DKIM and DMARC so your business email stops landing in spam" (75). Aimed at offices; most rival SPF gigs target cold emailers.
 
 Post in this order: 1, then 3, then 2. Listing 2 is the most crowded (about 20 lookalikes on one search page), so post it last or skip it on Fiverr.
 
-Upwork Project Catalog titles have no "I will" rule; the names above work there.
+Upwork Project Catalog titles have no "I will" rule. For Listing 1 use "Zapier or Make to n8n, run side by side with your old setup before the switch" (77 characters), not the heading above: on 12-28 growth counted 13 Upwork migration listings, nearly all selling a lower bill, and two of the newest use "lower monthly bill" and "nothing lost". The other two headings work as they are.
 
 **Prices stay as written** (owner, issue 17). For the record, from public search snippets on 12-18 (head of growth): Fiverr migration gigs show Basic prices of $15 to $80 (one at $250), SPF gigs $15 to $50, while Upwork catalog migration work runs $130 to $1,450. So Upwork fits our prices; on Fiverr our Basic is above the visible band. If a Fiverr gig has no order 3 weeks after it goes live, the CEO will suggest a lower Fiverr-only Basic (for example $60 for 1 workflow) with the numbers the owner sees in the seller dashboard.
 
