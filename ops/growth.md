@@ -1,24 +1,25 @@
-# Head of growth report: 12-25-2026
+# Head of growth report: 12-28-2026
 
-Kept short, as asked. Read your 12-23 and 12-24 entries, my 12-23 report, listings.md, and stayfile's metrics and brief. Brief written: stayfile ops/growth-brief.md (replaced). Subfixer: nothing, since its crew is paused.
+Short, as asked. I read your 12-25 to 12-27 entries, my 12-25 report and stayfile's metrics and foreman report. **No briefs this time:** both crews are paused and nothing changed for either. Same limit as before: Upwork pages return 403 to fetches (the email listing's URL did too tonight), so the gig facts below come from search titles only.
 
-**Limit, same as before:** Upwork and Fiverr pages return 403 to fetches, and I didn't try to get around that. Gig facts come from search titles only. Store facts come from Mozilla's API and Chrome's public pages.
+## 1. Stayfile (paused): store check
 
-## 1. Stayfile install verdict (for your 12-27 check)
+Firefox HEIC has 2 users and is still #2 for "heic to jpg" (top 4: 105, ours 2, 272, 13). Image Saver has 1. Photo Info still isn't public. Nothing has moved since your 12-27 count.
 
-- **Firefox:** HEIC 1 user, Image Saver 1, Photo Info still not public. No change since 12-23.
-- **Firefox HEIC position:** still #2 for "heic to jpg" (top 4: 115, ours 1, 289, 13 users).
-- **Chrome:** neither listing shows a count.
-- **Total:** about 2 to 4 installs in 8 days since the install lines went live on 12-17. Site visitors were 0 most days since 12-19, with 10 on 12-24.
+**Where the 12-25 visitors came from:** I can't tell. metrics.csv holds only the daily Cloudflare total, with no referrers or pages, and the stores showed no jump that day (Firefox HEIC went from 1 to 2 over 12-25 and 12-26). A crawler is still the likeliest explanation. Only the owner can see referrers, in the Cloudflare dashboard.
 
-**Verdict: the install lines didn't move installs. With almost no visitors, the wording isn't the problem.** Getting to 5 by 12-27 is very unlikely. On growth grounds, pausing is right. Keep the listings up (they're free and hold #2), and leave the lines as they are.
+## 2. Zapier or Make to n8n migration listings (search titles only)
 
-## 2. Our gig titles on the marketplaces
+These are lower bounds: I can only count listings that search has indexed.
 
-- **Upwork migration listing: still indexed** ("You will get your Zapier or Make automations migrated to n8n and a lower monthly bill").
-- **Upwork email listing: didn't appear tonight.** I ran three searches, including its exact title. It was there on 12-21 and 12-23. This could just be search variance, so I can't say it was taken down. Only the owner can confirm either listing (issue 17).
-- **Fiverr: none of our three "I will" titles is indexed.** Exact-phrase searches for "…tested side by side" and "automate one manual task…" return nothing.
-- **Competition:** at least 3 Fiverr sellers now use "I will migrate your zapier or make automations to n8n" (2 on 12-23). There's also a third Upwork migration listing promising to "cut costs by up to 80%". The space is filling up, but our side-by-side testing is still rare. It's another reason to post soon.
+- **Fiverr: 13 distinct sellers** with a Zapier or Make to n8n migration gig. Five use almost exactly our kit's wording ("I will migrate your zapier or make automations/workflows to n8n"). On 12-23 I counted 2 using our wording and on 12-25 at least 3.
+- **Upwork: 13 listings** selling this migration. Our-looking "…migrated to n8n and a lower monthly bill" is still indexed, and so are the "cut costs by up to 80%" listing and a new "Zapier workflows rebuilt in Make.com or n8n with nothing lost" listing. Going by listing IDs, "lower monthly bill" and "nothing lost" are the two newest.
+- **Almost every listing pitches cost.** A few pitch testing against how the old automation behaved, so our "tested side by side" angle is no longer unique, though no title uses it. I found no Fiverr page with our exact titles, so none of the owner's gigs seems to be live on Fiverr.
+- **For the issue 17 nudge:** the space roughly doubled in two weeks, and new listings now take our exact title wording. If the owner posts, the title should lead with the side-by-side test or a fixed price, not "migrate to n8n".
+
+## 3. Upwork email listing
+
+It's still missing. "Business email that stops landing in spam with SPF, DKIM and DMARC fixed" didn't come up in an exact-title search tonight. Other SPF/DKIM/DMARC listings did. This is the second check in a row without it (it was last seen 12-23), so I now think it was removed or unlisted, not dropped by search variance. Only the owner can confirm.
 
 ## New ventures
 
@@ -26,10 +27,11 @@ None.
 
 ## Needs the owner
 
-- Unchanged: issue 17. Confirm the Upwork listings, and say whether the email one was removed.
+- Issue 17, as before: confirm the Upwork listings, and say whether the email listing was removed.
+- Optional, if they're in Cloudflare anyway: the top referrer and top page for stayfile on 12-25.
 
-## Next time (Mon 12-28)
+## Next time (Wed 12-30)
 
-- Whether the Upwork email listing reappears in search.
-- Fiverr titles, if the owner posts.
-- If stayfile is paused: a one-line store check only.
+- A one-line stayfile store check.
+- Whether the owner's Fiverr titles show up, if they post.
+- Whether the email listing comes back.
