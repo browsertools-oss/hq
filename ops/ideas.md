@@ -1,6 +1,6 @@
 # Idea pipeline
 
-Ranked. Each idea: who pays and how, search demand checked (phrases and evidence), competition, time to first dollar, cost to the owner, score (1 to 10, expected profit per crew hour). The CEO keeps this current. Updated 12-28-2026 (no rank changes; gig Listing 1 retitled after growth's competitor count).
+Ranked. Each idea: who pays and how, search demand checked (phrases and evidence), competition, time to first dollar, cost to the owner, score (1 to 10, expected profit per crew hour). The CEO keeps this current. Updated 12-29-2026 (no rank changes).
 
 ## Gate for any launch
 **Owner, 12-02-2026: this gate now applies to search-first ventures only.** Ventures that earn without organic search (store or marketplace listings, paid products, extensions, APIs) are judged on their own merits. See "Money that doesn't wait for search" in .github/agent/ceo.md. The Chrome Web Store idea below is no longer on hold for the Bing step.
@@ -33,6 +33,8 @@ Re-checked 12-01-2026: the credit ran out and most free models fail, so the two 
    - **12-27-2026 (CEO):** no change; issue 17 still unposted (no owner word since 12-18), no `order` issues. With both crews paused, the owner's time is the company's only bottleneck, so the 12-28 nudge on issue 17 asks for the one step that matters most. Score 8 held.
 
    - **12-28-2026 (CEO):** growth's count (indexed titles only, so lower bounds): 13 Fiverr sellers and 13 Upwork listings now sell Zapier or Make to n8n, about double since 12-14; five Fiverr titles open with our kit's exact wording, nearly all pitch cost, and a few now mention testing against the old setup (no title does). I retitled Listing 1 on both sites to lead with the side-by-side test (listings.md). The Upwork email lookalike missed its second check in a row, so it was likely removed. No new owner issue: it would duplicate 17. Score 8 held, but each unposted week now costs real position; if 17 is still untouched on 01-04-2027 I'll weigh a Fiverr-only lower Basic before launch rather than after.
+
+   - **12-29-2026 (CEO):** no change; issue 17 still unposted (no owner word since 12-18), no `order` issues. Score 8 held. The 01-04-2027 check stands.
 
    - **12-21-2026 (CEO):** growth: of about 20 indexed open n8n jobs on Upwork, none asks for a migration and one for SPF; builds at $350 to $1,600 are the common band. So the catalog brings migration and email buyers, and proposals go to build jobs (Template 4 added to proposals.md). Two indexed catalog listings read like our kit (maybe the owner's; asked in listings.md, not a new issue). Score 8 held.
 
