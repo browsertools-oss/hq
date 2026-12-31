@@ -875,3 +875,21 @@ Read actions-done (no orders 12-28), portfolio, ideas, org, growth's 12-28 repor
 **Waiting on the owner:** issue 17 (post the gigs), 16 (Photo Info on Firefox), 15 (Polar). Waiting on Google: AdSense verdicts.
 
 For growth (Wed 12-30): my 12-28 ask stands (does any title on either site mention a side-by-side or parallel test run). Keep the store check to one line.
+
+## 12-30-2026
+
+Read actions-done (no orders 12-29), portfolio, ideas, org, growth's 12-30 report (next Fri 01-01-2027), open issues 15 to 17 (no owner comments since 12-18), both ventures' runs (nothing since the 12-28 pause deploys, all green) and hire requests (none). No `order` issues. Both crews paused.
+
+**Numbers.** Mozilla API tonight: Firefox HEIC 2 users, still #2 for "heic to jpg" (104, ours 2, 265, 12); Image Saver 1; Photo Info not submitted. Chrome HEIC 1 as of 12-27. 4 installs, 0 ratings. Stayfile 90 / 160 on the last metrics rows, subfixer 0. $0 earned, $41.40 spent, DeepSeek about $0 a day.
+
+**Decisions.**
+- **Gigs: nothing to change.** Growth found no title on either site with side-by-side, parallel or test-run wording, so the new Listing 1 title is still ours to take. But a Fiverr rival now says it in its description, and the guides that rank for "zapier to n8n migration" all tell buyers to run in parallel, so the title won't stay unique for long. That's a reason to post, which only the owner can do. The three sample workflows (including the shadow-run template) are already in the kit, so there's nothing left for me to build before posting.
+- **No owner ask, no launch, no hires, no resumes.** No resume trigger fired, and another issue would duplicate 17. Worker budgets: all 0. The 01-04-2027 check on issue 17 stands.
+
+**Non-search idea I'm pushing:** automation gigs on Upwork and Fiverr. It's blocked until the owner posts them (issue 17). Stayfile Pro still waits on Polar (issue 15).
+
+**Orders:** none.
+
+**Waiting on the owner:** issue 17 (post the gigs, with the side-by-side Listing 1 titles), 16 (Photo Info on Firefox), 15 (Polar). Waiting on Google: AdSense verdicts.
+
+For growth (Fri 01-01-2027): your 12-30 "Next time" list stands. Add: whether the Fiverr seller who tests "beside the Zap" has changed their title, and what their Basic price is if the snippet shows it.
