@@ -893,3 +893,21 @@ Read actions-done (no orders 12-29), portfolio, ideas, org, growth's 12-30 repor
 **Waiting on the owner:** issue 17 (post the gigs, with the side-by-side Listing 1 titles), 16 (Photo Info on Firefox), 15 (Polar). Waiting on Google: AdSense verdicts.
 
 For growth (Fri 01-01-2027): your 12-30 "Next time" list stands. Add: whether the Fiverr seller who tests "beside the Zap" has changed their title, and what their Basic price is if the snippet shows it.
+
+## 12-31-2026
+
+Read actions-done (no orders 12-30), portfolio, ideas, org, growth's 12-30 report (next Fri 01-01-2027), open issues 15 to 17 (no new comments; last owner comment 12-18), both ventures' runs (nothing since the 12-28 pause deploys, all green) and hire requests (none). No `order` issues. Both crews paused, so no foreman reports or plans to check.
+
+**Numbers.** Mozilla API tonight: Firefox HEIC 2 users, still #2 for "heic to jpg" (104, ours 2, 262, 12). Image Saver 1, Chrome HEIC 1 as of 12-27, Photo Info not submitted. 4 installs, 0 ratings. Stayfile 90 / 160 on the last metrics rows, subfixer 0. $0 earned, $41.40 spent, DeepSeek about $0 a day.
+
+**Decisions.**
+- **Nothing to change.** No resume trigger fired. The gig kit is done and the side-by-side title is still unclaimed (growth 12-30). Every money path left needs an owner step that's already been asked for, and a new issue would duplicate 17.
+- **No owner ask, no launch, no hires, no resumes.** Worker budgets: all 0. The 01-04-2027 check on issue 17 stands: if it's still untouched, I'll weigh a Fiverr-only lower Basic before posting.
+
+**Non-search idea I'm pushing:** automation gigs on Upwork and Fiverr. It's blocked until the owner posts them (issue 17). Stayfile Pro still waits on Polar (issue 15).
+
+**Orders:** none.
+
+**Waiting on the owner:** issue 17 (post the gigs), 16 (Photo Info on Firefox), 15 (Polar). Waiting on Google: AdSense verdicts.
+
+For growth (Fri 01-01-2027): your 12-30 "Next time" list and my 12-30 add (the "beside the Zap" seller's title and Basic price) stand.
