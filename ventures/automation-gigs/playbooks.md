@@ -20,8 +20,8 @@ Intake questions:
 Build plan:
 1. Inventory: one row per workflow: trigger, steps, apps, how often it runs, what breaks if it stops. Flag anything with no n8n node (rare; use the HTTP Request node with the app's API).
 2. Rebuild in n8n, one workflow at a time. Zapier "Formatter" steps become Set or Code nodes; "Filter" and "Paths" become IF or Switch; Make "Iterator" and "Aggregator" are mostly automatic in n8n (it runs per item).
-3. Run side by side: n8n writes to a test sheet or a test inbox for 1 to 3 days while Zapier or Make keeps the real job. Compare outputs.
-4. Switch over: turn the old one off, n8n on for real, watch the first live runs.
+3. Run side by side: add one POST step to each old Zap or scenario that sends its input to `n8n/zap-shadow-run.json`, which logs every run to a "Parity log" sheet the buyer can open. n8n writes to a test sheet or a test inbox for 1 to 3 days (up to a week for workflows that run rarely) while Zapier or Make keeps the real job. Compare outputs row by row and show the buyer the sheet before switching.
+4. Switch over: turn the old one off (pause it, don't delete it), n8n on for real, watch the first live runs. Write the rollback note: which old Zaps or scenarios are paused, and that turning them back on and pausing the n8n workflow undoes the move. Tell the buyer to delete the old ones only after their next billing cycle.
 5. Error alerts (Standard and up): an Error Trigger workflow that emails the buyer when any workflow fails. Sample: `n8n/error-alert.json`.
 6. Self-hosted (Premium): n8n with Docker Compose on a small VPS, HTTPS via Caddy, daily backup of the n8n data folder. Follow n8n's own docker-compose guide (docs.n8n.io/hosting/installation/server-setups/); don't invent a setup.
 
@@ -65,6 +65,7 @@ What was built: <one line per workflow or change>
 Where it runs: <tool, account, plan>
 What it costs you each month: <before> -> <after>
 What to do if it breaks: <the alert you'll get, and the first thing to check>
+How to roll back (migrations): <the paused Zaps or scenarios to turn back on, and the n8n workflows to pause>
 What I can't see after handoff: <access removed on (date)>
 Recording: <attached>
 If you'd like someone to keep it running: <care plan line below, migrations and Premium orders only>

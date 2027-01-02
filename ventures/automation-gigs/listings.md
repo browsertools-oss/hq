@@ -20,7 +20,9 @@ Why first: the buyer can measure the saving, so it's easy to say yes. Several se
 
 Description:
 
-> Zapier and Make bill for every step. n8n counts a whole run as one, and you can host it yourself. I'll rebuild your current automations in n8n, run both side by side until the results match, then switch you over. You get a one page doc of what runs where and a short screen recording. If a workflow can't move cleanly, I'll tell you before you pay for it.
+> Zapier and Make bill for every step. n8n counts a whole run as one, and you can host it yourself. I'll rebuild your current automations in n8n and run both side by side. Your old Zap gets one extra step that writes every run to a parity sheet, so you can see the old and new results line up row by row before anything is switched off. Your old setup stays on until they match, and you get a written rollback note in case you ever want to go back. You also get a one page doc of what runs where and a short screen recording. If a workflow can't move cleanly, or your volume is too low for the move to save money, I'll tell you before you pay for it.
+
+Changed 01-01-2027: by then at least three Fiverr gigs and two Upwork listings said "parallel run" in their descriptions (head of growth), so this one now says what we do that they don't: a parity sheet the buyer can read (zap-shadow-run.json in n8n/) and a written rollback note. If you've already posted Listing 1, paste this description over the old one.
 
 Requirements to ask the buyer for: a list or screenshots of the zaps or scenarios, the apps involved, whether they want n8n Cloud or self-hosted.
 
